@@ -390,9 +390,21 @@
   /* ------------------------------------------------------------------------
      4. Progressive GitHub Org Metadata Sync (graceful, cached, public-only)
      ------------------------------------------------------------------------ */
-  const CACHE_KEY = "prklbs_gh_repos_v2";
+  const CACHE_KEY = "prklbs_gh_repos_v3";
   const CACHE_TTL_MS = 10 * 60 * 1000;
-  const FEATURED = new Set(["lapmode", "fling", "agent-status", "ledge"]);
+  const FEATURED = new Set([
+    "lapmode",
+    "fling",
+    "agent-status",
+    "ledge",
+    "agentleman",
+    "strudel",
+    "podium",
+    "bestlinkd",
+    "blinkpad",
+    "podman-dockerer",
+    "smarterdns",
+  ]);
   const SITE_REPOS = new Set(["perkelelabs.com", "perkelelabs.github.io", ".github"]);
 
   function formatRelativeDate(iso) {

@@ -2,7 +2,7 @@
 
 Official website for **Perkele Labs** (`github.com/perkelelabs`).
 
-Zero-framework, static HTML/CSS/JS site showcasing Perkele Labs open-source projects (`lapmode`, `fling`, `agent-status`) with progressive GitHub API sync for future public repositories.
+Zero-framework, static HTML/CSS/JS site showcasing Perkele Labs open-source projects (`lapmode`, `fling`, `agent-status`, `ledge`, `agentleman`, `strudel`, `podium`, `bestlinkd`, `blinkpad`, `podman-dockerer`, and `smarterdns`) with progressive GitHub API sync for future public repositories.
 
 ## Local Preview
 

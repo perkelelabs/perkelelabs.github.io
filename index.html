@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Perkele Labs // Sharp Systems Tools for Linux &amp; Coding Agents</title>
-  <meta name="description" content="Perkele Labs builds minimal, native Rust utilities for desktop Linux, Wayland, and coding agents: lapmode, fling, agent-status, and ledge. Zero bloat, zero telemetry, MIT open source.">
+  <meta name="description" content="Perkele Labs builds minimal, native Rust utilities for desktop Linux, Wayland, KVM, and coding agents: lapmode, fling, agent-status, ledge, agentleman, strudel, podium, bestlinkd, blinkpad, podman-dockerer, and smarterdns. Zero bloat, zero telemetry, MIT open source.">
   <meta name="theme-color" content="#0A0B0E">
   <link rel="canonical" href="https://perkelelabs.com/">
 
@@ -19,7 +19,7 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Perkele Labs // Sharp Systems Tools for Linux &amp; Coding Agents">
-  <meta name="twitter:description" content="Minimal, native Rust utilities for desktop Linux, Wayland, and coding agents: lapmode, fling, agent-status, and ledge.">
+  <meta name="twitter:description" content="Minimal, native Rust utilities for desktop Linux, Wayland, KVM, and coding agents: lapmode, fling, agent-status, ledge, agentleman, strudel, podium, bestlinkd, blinkpad, and more.">
   <meta name="twitter:image" content="https://perkelelabs.com/assets/og-image.png">
 
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="css/style.css?v=2">
+  <link rel="stylesheet" href="css/style.css?v=3">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -46,6 +46,7 @@
 
       <nav class="site-nav" aria-label="Primary">
         <a href="#projects">Projects</a>
+        <a href="#catalog">Catalog</a>
         <a href="#manifesto">Manifesto</a>
         <a href="#stack">Stack</a>
         <a class="nav-github" href="https://github.com/perkelelabs" target="_blank" rel="noopener noreferrer">
@@ -115,7 +116,7 @@
               </div>
               <div class="dossier-row">
                 <dt>PUBLIC REPOS</dt>
-                <dd id="org-repo-count">04</dd>
+                <dd id="org-repo-count">11</dd>
               </div>
               <div class="dossier-row">
                 <dt>LICENSE</dt>
@@ -143,6 +144,11 @@
                 <span class="jump-id">04</span>
                 <span class="jump-name">ledge</span>
                 <span class="jump-tag">Drop Shelf</span>
+              </a>
+              <a class="jump-wide" href="#catalog">
+                <span class="jump-id">05 - 11</span>
+                <span class="jump-name">+7 Systems &amp; Workstation Tools -&gt;</span>
+                <span class="jump-tag">agentleman · strudel · podium · bestlinkd · blinkpad · podman-dockerer · smarterdns</span>
               </a>
             </div>
           </aside>
@@ -589,6 +595,243 @@
           </div>
         </article>
 
+        <!-- SYSTEMS & WORKSTATION CATALOG (PROJECTS 05 - 11) -->
+        <div id="catalog" class="catalog-wrap">
+          <div class="catalog-head">
+            <div class="catalog-head-meta">
+              <span class="tag tag-outline">05 - 11 // SYSTEMS &amp; WORKSTATION CATALOG</span>
+              <h3>More native tools from the lab.</h3>
+            </div>
+            <p class="catalog-sub">
+              Daemons, KVM managers, Wayland helpers, and hardware utilities built to solve daily ThinkPad and Fedora workstation friction.
+            </p>
+          </div>
+
+          <div class="catalog-grid">
+            <!-- 05: AGENTLEMAN -->
+            <article id="project-agentleman" class="catalog-card" data-repo="agentleman">
+              <div class="catalog-card-top">
+                <span class="tag tag-red">05 // CLOSED-LID GUARD</span>
+                <span class="tag tag-outline">Rust + zbus</span>
+                <span class="repo-meta-live" data-repo-meta="agentleman"></span>
+              </div>
+              <div class="catalog-title-row">
+                <h4>agentleman</h4>
+                <span class="catalog-tagline">A gentleman carries his laptop closed.</span>
+              </div>
+              <p class="catalog-desc">
+                Keeps your laptop awake with the lid closed so background coding agents and builds finish while you commute, guarded by automatic screen locking, <code>power-saver</code> throttling, MPRIS media fade-out, audible chimes, and thermal/battery safety cutoffs.
+              </p>
+              <div class="catalog-chips">
+                <span>Linux + macOS</span>
+                <span>Thermal / Battery Guards</span>
+                <span>Claude &amp; agy Hooks</span>
+              </div>
+              <div class="catalog-footer">
+                <div class="clone-box clone-box-sm">
+                  <code>git clone https://github.com/perkelelabs/agentleman</code>
+                  <button class="copy-btn" type="button" data-copy="git clone https://github.com/perkelelabs/agentleman" aria-label="Copy agentleman clone command">Copy</button>
+                </div>
+                <a class="link-primary" href="https://github.com/perkelelabs/agentleman" target="_blank" rel="noopener noreferrer">Repo -&gt;</a>
+              </div>
+            </article>
+
+            <!-- 06: STRUDEL -->
+            <article id="project-strudel" class="catalog-card" data-repo="strudel">
+              <div class="catalog-card-top">
+                <span class="tag tag-cyan">06 // MACOS KVM MANAGER</span>
+                <span class="tag tag-outline">Rust + GTK4 + KVM</span>
+                <span class="repo-meta-live" data-repo-meta="strudel"></span>
+              </div>
+              <div class="catalog-title-row">
+                <h4>strudel</h4>
+                <span class="catalog-tagline">Native macOS virtual machines on Linux KVM.</span>
+              </div>
+              <p class="catalog-desc">
+                All-Rust GTK4/libadwaita macOS VM manager with one-click Apple recovery downloads and SHA-256 chunklist verification, pure-Rust OpenCore/GPT/FAT32 EFI patching, embedded RFB 3.8 display console, PipeWire audio, and a virtual UVC webcam bridge.
+              </p>
+              <div class="catalog-chips">
+                <span>iMac19,1 SMBIOS</span>
+                <span>RFB 3.8 + PipeWire</span>
+                <span>Virtual UVC Camera</span>
+              </div>
+              <div class="catalog-footer">
+                <div class="clone-box clone-box-sm">
+                  <code>git clone https://github.com/perkelelabs/strudel</code>
+                  <button class="copy-btn" type="button" data-copy="git clone https://github.com/perkelelabs/strudel" aria-label="Copy strudel clone command">Copy</button>
+                </div>
+                <a class="link-primary" href="https://github.com/perkelelabs/strudel" target="_blank" rel="noopener noreferrer">Repo -&gt;</a>
+              </div>
+            </article>
+
+            <!-- 07: PODIUM -->
+            <article id="project-podium" class="catalog-card" data-repo="podium">
+              <div class="catalog-card-top">
+                <span class="tag tag-amber">07 // PROJECTOR SAFE MODE</span>
+                <span class="tag tag-outline">Rust + GTK4</span>
+                <span class="repo-meta-live" data-repo-meta="podium"></span>
+              </div>
+              <div class="catalog-title-row">
+                <h4>podium</h4>
+                <span class="catalog-tagline">One-command presentation mode for GNOME Wayland.</span>
+              </div>
+              <p class="catalog-desc">
+                Locks external HDMI/DP projectors to reliable <code>1080p60</code> SDR without disturbing laptop HiDPI scaling. Includes a 0ms projector blackout curtain, send-to-stage window fling, Do Not Disturb, Caffeine, hotplug auto-restore, and a Quick Settings tile.
+              </p>
+              <div class="catalog-chips">
+                <span>1080p60 Safe Mode</span>
+                <span>0ms Blackout Curtain</span>
+                <span>GNOME Quick Settings</span>
+              </div>
+              <div class="catalog-footer">
+                <div class="clone-box clone-box-sm">
+                  <code>git clone https://github.com/perkelelabs/podium</code>
+                  <button class="copy-btn" type="button" data-copy="git clone https://github.com/perkelelabs/podium" aria-label="Copy podium clone command">Copy</button>
+                </div>
+                <a class="link-primary" href="https://github.com/perkelelabs/podium" target="_blank" rel="noopener noreferrer">Repo -&gt;</a>
+              </div>
+            </article>
+
+            <!-- 08: BESTLINKD -->
+            <article id="project-bestlinkd" class="catalog-card" data-repo="bestlinkd">
+              <div class="catalog-card-top">
+                <span class="tag tag-emerald">08 // UPLINK STEERING</span>
+                <span class="tag tag-outline">Rust + libc</span>
+                <span class="repo-meta-live" data-repo-meta="bestlinkd"></span>
+              </div>
+              <div class="catalog-title-row">
+                <h4>bestlinkd</h4>
+                <span class="catalog-tagline">Quality-aware Wi-Fi / 5G steering daemon.</span>
+              </div>
+              <p class="catalog-desc">
+                Probes Wi-Fi and WWAN per interface via unprivileged ICMP bursts, HTTP 204 checks, and fresh-source-port UDP DNS probes to detect CGNAT exhaustion, then steers IPv4/IPv6 routes and DNS atomically in NetworkManager with a GNOME top-bar indicator.
+              </p>
+              <div class="catalog-chips">
+                <span>ICMP + HTTP + DNS</span>
+                <span>Zero Disconnects</span>
+                <span>5G Self-Healing</span>
+              </div>
+              <div class="catalog-footer">
+                <div class="clone-box clone-box-sm">
+                  <code>git clone https://github.com/perkelelabs/bestlinkd</code>
+                  <button class="copy-btn" type="button" data-copy="git clone https://github.com/perkelelabs/bestlinkd" aria-label="Copy bestlinkd clone command">Copy</button>
+                </div>
+                <a class="link-primary" href="https://github.com/perkelelabs/bestlinkd" target="_blank" rel="noopener noreferrer">Repo -&gt;</a>
+              </div>
+            </article>
+
+            <!-- 09: BLINKPAD -->
+            <article id="project-blinkpad" class="catalog-card" data-repo="blinkpad">
+              <div class="catalog-card-top">
+                <span class="tag tag-red">09 // THINKPAD HARDWARE</span>
+                <span class="tag tag-outline">Rust + libc</span>
+                <span class="repo-meta-live" data-repo-meta="blinkpad"></span>
+              </div>
+              <div class="catalog-title-row">
+                <h4>blinkpad</h4>
+                <span class="catalog-tagline">100 Hz software PWM and full ThinkPad LED control.</span>
+              </div>
+              <p class="catalog-desc">
+                Smooth software PWM dimming, breathing waves, multi-LED sweeps, and dual-channel orange/white side LED color mixing across <code>thinkpad_acpi</code>, Intel <code>INT3472</code> GPIO, and <code>acpi_call</code> on ThinkPad LEDs with no hardware dimmer.
+              </p>
+              <div class="catalog-chips">
+                <span>100 Hz Software PWM</span>
+                <span>Side LED Color Mix</span>
+                <span>12+ LED Backends</span>
+              </div>
+              <div class="catalog-footer">
+                <div class="clone-box clone-box-sm">
+                  <code>git clone https://github.com/perkelelabs/blinkpad</code>
+                  <button class="copy-btn" type="button" data-copy="git clone https://github.com/perkelelabs/blinkpad" aria-label="Copy blinkpad clone command">Copy</button>
+                </div>
+                <a class="link-primary" href="https://github.com/perkelelabs/blinkpad" target="_blank" rel="noopener noreferrer">Repo -&gt;</a>
+              </div>
+            </article>
+
+            <!-- 10: PODMAN-DOCKERER -->
+            <article id="project-podman-dockerer" class="catalog-card" data-repo="podman-dockerer">
+              <div class="catalog-card-top">
+                <span class="tag tag-cyan">10 // CONTAINER TOOLING</span>
+                <span class="tag tag-outline">Bash + Podman</span>
+                <span class="repo-meta-live" data-repo-meta="podman-dockerer"></span>
+              </div>
+              <div class="catalog-title-row">
+                <h4>podman-dockerer</h4>
+                <span class="catalog-tagline">Drop-in Docker compatibility on Fedora in one command.</span>
+              </div>
+              <p class="catalog-desc">
+                Idempotent setup script that installs <code>podman-docker</code> and <code>podman-compose</code>, silences the CLI notice, enables rootless <code>podman.socket</code>, wires <code>DOCKER_HOST</code> into Bash/Fish/systemd sessions, and verifies the Engine API.
+              </p>
+              <div class="catalog-chips">
+                <span>Fedora Linux</span>
+                <span>Rootless Socket</span>
+                <span>Dry-Run + Verify</span>
+              </div>
+              <div class="catalog-footer">
+                <div class="clone-box clone-box-sm">
+                  <code>git clone https://github.com/perkelelabs/podman-dockerer</code>
+                  <button class="copy-btn" type="button" data-copy="git clone https://github.com/perkelelabs/podman-dockerer" aria-label="Copy podman-dockerer clone command">Copy</button>
+                </div>
+                <a class="link-primary" href="https://github.com/perkelelabs/podman-dockerer" target="_blank" rel="noopener noreferrer">Repo -&gt;</a>
+              </div>
+            </article>
+
+            <!-- 11: SMARTERDNS -->
+            <article id="project-smarterdns" class="catalog-card" data-repo="smarterdns">
+              <div class="catalog-card-top">
+                <span class="tag tag-amber">11 // DNS MULTIPLEXER // PLAN</span>
+                <span class="tag tag-outline">Rust · RFC</span>
+                <span class="repo-meta-live" data-repo-meta="smarterdns"></span>
+              </div>
+              <div class="catalog-title-row">
+                <h4>smarterdns</h4>
+                <span class="catalog-tagline">CGNAT-immune DoT multiplexer + ad blocker.</span>
+              </div>
+              <p class="catalog-desc">
+                Architecture plan for a single-binary pure-Rust DNS-over-TLS (port 853) multiplexer and Pi-hole replacement featuring zero UDP CGNAT port exhaustion, singleflight caching, prefetch, RFC 8767 serve-stale, and an embedded web UI.
+              </p>
+              <div class="catalog-chips">
+                <span>Pipelined DoT (853)</span>
+                <span>Serve-Stale Cache</span>
+                <span>Architecture Plan</span>
+              </div>
+              <div class="catalog-footer">
+                <div class="clone-box clone-box-sm">
+                  <code>git clone https://github.com/perkelelabs/smarterdns</code>
+                  <button class="copy-btn" type="button" data-copy="git clone https://github.com/perkelelabs/smarterdns" aria-label="Copy smarterdns clone command">Copy</button>
+                </div>
+                <a class="link-primary" href="https://github.com/perkelelabs/smarterdns/blob/main/PLAN.md" target="_blank" rel="noopener noreferrer">Plan -&gt;</a>
+              </div>
+            </article>
+
+            <!-- ALL REPOS INDEX CARD -->
+            <article class="catalog-card catalog-card-cta">
+              <div class="catalog-card-top">
+                <span class="tag tag-emerald">GITHUB.COM/PERKELELABS</span>
+                <span class="tag tag-outline">MIT Open Source</span>
+              </div>
+              <div class="catalog-title-row">
+                <h4>All Repositories</h4>
+                <span class="catalog-tagline">Zero bloat. Zero telemetry.</span>
+              </div>
+              <p class="catalog-desc">
+                Every public repository, Containerfile, GNOME Shell extension (<code>com.perkelelabs.*</code>), and architecture doc lives openly on GitHub. Star a tool, file an issue, or ship a patch.
+              </p>
+              <div class="catalog-chips">
+                <span>com.perkelelabs.*</span>
+                <span>Rootless Podman</span>
+                <span>Made in Finland</span>
+              </div>
+              <div class="catalog-footer">
+                <a class="btn btn-primary btn-sm" href="https://github.com/orgs/perkelelabs/repositories" target="_blank" rel="noopener noreferrer">
+                  <span>Browse All Repositories</span>
+                  <span class="arrow" aria-hidden="true">-&gt;</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+
         <!-- Dynamic extra public repos (populated automatically if new public repos appear on github.com/perkelelabs) -->
         <div id="extra-repos-wrap" class="extra-repos" hidden>
           <div class="extra-repos-head">
@@ -692,6 +935,8 @@
               <span class="tech-chip">GNOME / Wayland</span>
               <span class="tech-chip">GTK4 + libadwaita</span>
               <span class="tech-chip">Flatpak Portals</span>
+              <span class="tech-chip">KVM / QEMU / PipeWire</span>
+              <span class="tech-chip">NetworkManager &amp; D-Bus</span>
               <span class="tech-chip">tuned-ppd &amp; uclamp</span>
               <span class="tech-chip">Intel / AMD RAPL</span>
               <span class="tech-chip">gitoxide</span>
@@ -731,12 +976,19 @@
         <a href="https://github.com/perkelelabs/fling" target="_blank" rel="noopener noreferrer">fling</a>
         <a href="https://github.com/perkelelabs/agent-status" target="_blank" rel="noopener noreferrer">agent-status</a>
         <a href="https://github.com/perkelelabs/ledge" target="_blank" rel="noopener noreferrer">ledge</a>
+        <a href="https://github.com/perkelelabs/agentleman" target="_blank" rel="noopener noreferrer">agentleman</a>
+        <a href="https://github.com/perkelelabs/strudel" target="_blank" rel="noopener noreferrer">strudel</a>
+        <a href="https://github.com/perkelelabs/podium" target="_blank" rel="noopener noreferrer">podium</a>
+        <a href="https://github.com/perkelelabs/bestlinkd" target="_blank" rel="noopener noreferrer">bestlinkd</a>
+        <a href="https://github.com/perkelelabs/blinkpad" target="_blank" rel="noopener noreferrer">blinkpad</a>
+        <a href="https://github.com/perkelelabs/podman-dockerer" target="_blank" rel="noopener noreferrer">podman-dockerer</a>
+        <a href="https://github.com/perkelelabs/smarterdns" target="_blank" rel="noopener noreferrer">smarterdns</a>
         <a href="https://github.com/perkelelabs" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
       <div class="footer-copy">MIT License // Made in Finland</div>
     </div>
   </footer>
 
-  <script src="js/main.js?v=2" defer></script>
+  <script src="js/main.js?v=3" defer></script>
 </body>
 </html>
