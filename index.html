@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perkele Labs // Sharp Systems Tools for Linux &amp; Coding Agents</title>
+  <meta name="description" content="Perkele Labs builds minimal, native Rust utilities for desktop Linux, Wayland, and coding agents: lapmode, fling, and agent-status. Zero bloat, zero telemetry, MIT open source.">
+  <meta name="theme-color" content="#0A0B0E">
+  <link rel="canonical" href="https://perkelelabs.com/">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://perkelelabs.com/">
+  <meta property="og:site_name" content="Perkele Labs">
+  <meta property="og:title" content="Perkele Labs // Sharp Systems Tools for Linux &amp; Coding Agents">
+  <meta property="og:description" content="Minimal, native Rust utilities for desktop Linux, Wayland, and coding agents. Open source at github.com/perkelelabs.">
+  <meta property="og:image" content="https://perkelelabs.com/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Perkele Labs // Sharp Systems Tools for Linux &amp; Coding Agents">
+  <meta name="twitter:description" content="Minimal, native Rust utilities for desktop Linux, Wayland, and coding agents: lapmode, fling, and agent-status.">
+  <meta name="twitter:image" content="https://perkelelabs.com/assets/og-image.png">
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/prklbs-logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Top Chrome Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-lockup" href="#top" aria-label="Perkele Labs Home">
+        <img class="brand-flame" src="assets/favicon.svg" alt="" width="28" height="28">
+        <span class="brand-name">PERKELE LABS</span>
+        <span class="brand-divider" aria-hidden="true">//</span>
+        <span class="brand-domain">perkelelabs.com</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#projects">Projects</a>
+        <a href="#manifesto">Manifesto</a>
+        <a href="#stack">Stack</a>
+        <a class="nav-github" href="https://github.com/perkelelabs" target="_blank" rel="noopener noreferrer">
+          <svg class="icon-gh" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+            <path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
+          </svg>
+          <span>GitHub</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section id="top" class="hero">
+      <div class="reg-grid-dark" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow">
+              <span class="sq" aria-hidden="true"></span>
+              <span>FINLAND // OPEN-SOURCE SYSTEMS LAB</span>
+            </div>
+
+            <h1>
+              Sharp systems tools for <span class="text-flame">desktop Linux</span> and coding agents.
+            </h1>
+
+            <p class="hero-lead">
+              Perkele Labs builds minimal, native Rust utilities that fix the rough edges of daily Linux workstations and terminal workflows. Fast foreground, clean architecture, zero telemetry.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects">
+                <span>Explore Projects</span>
+                <span class="arrow" aria-hidden="true">-&gt;</span>
+              </a>
+              <a class="btn btn-secondary" href="https://github.com/perkelelabs" target="_blank" rel="noopener noreferrer">
+                <svg class="icon-gh" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+                  <path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
+                </svg>
+                <span>github.com/perkelelabs</span>
+              </a>
+            </div>
+          </div>
+
+          <aside class="hero-dossier" aria-label="Perkele Labs overview">
+            <div class="dossier-chrome">
+              <span>PRKLBS // LAB DOSSIER</span>
+              <span class="status-live"><span class="pulse-dot" aria-hidden="true"></span> ACTIVE</span>
+            </div>
+
+            <div class="dossier-emblem-wrap">
+              <img class="dossier-emblem" src="assets/prklbs-logo.png" alt="Perkele Labs flame logo with prklbs wordmark" width="210" height="210">
+            </div>
+
+            <dl class="dossier-specs">
+              <div class="dossier-row">
+                <dt>ORG</dt>
+                <dd>github.com/perkelelabs</dd>
+              </div>
+              <div class="dossier-row">
+                <dt>PRIMARY STACK</dt>
+                <dd>Rust / libc / GTK4 / Wayland</dd>
+              </div>
+              <div class="dossier-row">
+                <dt>PUBLIC REPOS</dt>
+                <dd id="org-repo-count">03</dd>
+              </div>
+              <div class="dossier-row">
+                <dt>LICENSE</dt>
+                <dd>MIT Open Source</dd>
+              </div>
+            </dl>
+
+            <div class="dossier-jumps">
+              <a href="#project-lapmode">
+                <span class="jump-id">01</span>
+                <span class="jump-name">lapmode</span>
+                <span class="jump-tag">CPU Steering</span>
+              </a>
+              <a href="#project-fling">
+                <span class="jump-id">02</span>
+                <span class="jump-name">fling</span>
+                <span class="jump-tag">Share Sheet</span>
+              </a>
+              <a href="#project-agent-status">
+                <span class="jump-id">03</span>
+                <span class="jump-name">agent-status</span>
+                <span class="jump-tag">Agent CLI</span>
+              </a>
+            </div>
+          </aside>
+        </div>
+
+        <div class="spec-strip" role="list" aria-label="Lab characteristics">
+          <div class="spec-strip-item" role="listitem">
+            <div class="spec-strip-k">LANGUAGE</div>
+            <div class="spec-strip-v">Rust-First</div>
+          </div>
+          <div class="spec-strip-item" role="listitem">
+            <div class="spec-strip-k">DEPENDENCIES</div>
+            <div class="spec-strip-v">std + libc</div>
+          </div>
+          <div class="spec-strip-item" role="listitem">
+            <div class="spec-strip-k">BUILDS</div>
+            <div class="spec-strip-v accent-emerald">Rootless Podman</div>
+          </div>
+          <div class="spec-strip-item" role="listitem">
+            <div class="spec-strip-k">TELEMETRY</div>
+            <div class="spec-strip-v accent-cyan">Zero</div>
+          </div>
+          <div class="spec-strip-item" role="listitem">
+            <div class="spec-strip-k">ORIGIN</div>
+            <div class="spec-strip-v accent-flame">Finland</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SHOWCASE -->
+    <section id="projects" class="projects-section">
+      <div class="reg-grid-dark" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="section-chrome">
+          <div class="section-chrome-left">
+            <span class="sq" aria-hidden="true"></span>
+            <span>01 // PUBLIC REPOSITORIES</span>
+          </div>
+          <div class="section-chrome-right">GITHUB.COM/PERKELELABS</div>
+        </div>
+
+        <div class="section-head">
+          <h2>Built to run every day.</h2>
+          <p class="section-sub">
+            Focused native tools born out of real Linux workstation and developer pain points. No Electron wrappers, no background bloat, no hand-waving.
+          </p>
+        </div>
+
+        <!-- PROJECT 01: LAPMODE -->
+        <article id="project-lapmode" class="project-showcase" data-repo="lapmode">
+          <div class="project-info">
+            <div class="project-meta-row">
+              <span class="tag tag-red">01 // POWER &amp; CPU STEERING</span>
+              <span class="tag tag-outline">Rust + libc</span>
+              <span class="repo-meta-live" data-repo-meta="lapmode"></span>
+            </div>
+
+            <div class="project-title-row">
+              <h3>lapmode</h3>
+              <span class="project-tagline">Fast foreground. Cool lap. Long battery.</span>
+            </div>
+
+            <p class="project-desc">
+              Zero-config <strong>Focus-Follows-Power</strong> hybrid CPU steering for Linux laptops. An event-driven Wayland focus bridge routes your active window (and only the active foreground PTY inside terminals) to P-cores at full turbo, while locking background tabs, idle panes, and container builds onto your LP-E efficiency island.
+            </p>
+
+            <div class="metrics-grid">
+              <div class="metric-box">
+                <div class="metric-val">&lt; 1 ms</div>
+                <div class="metric-lbl">FOCUS SWITCH</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-val">&lt; 0.05%</div>
+                <div class="metric-lbl">DAEMON CPU</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-val accent-emerald">RAPL</div>
+                <div class="metric-lbl">PER-APP ENERGY</div>
+              </div>
+            </div>
+
+            <ul class="feature-list">
+              <li><strong>Active-PTY terminal awareness:</strong> boosts only the pane you are typing in via Linux <code>devpts</code> <code>atime</code> + <code>tpgid</code>.</li>
+              <li><strong>Zero-sudo on-demand burst:</strong> run <code>lapmode -- cargo build --release</code> or <code>lapmode turbo 5m</code> for scoped full speed.</li>
+              <li><strong>Three native GNOME power modes:</strong> Balanced (Daily Driver), Power Saver (Ultra Eco), and Performance (Full Send).</li>
+            </ul>
+
+            <div class="project-footer">
+              <div class="clone-box">
+                <code>git clone https://github.com/perkelelabs/lapmode</code>
+                <button class="copy-btn" type="button" data-copy="git clone https://github.com/perkelelabs/lapmode" aria-label="Copy lapmode clone command">Copy</button>
+              </div>
+              <div class="project-links">
+                <a class="link-primary" href="https://github.com/perkelelabs/lapmode" target="_blank" rel="noopener noreferrer">Repository -&gt;</a>
+                <a class="link-secondary" href="https://github.com/perkelelabs/lapmode/blob/main/docs/perkele-labs-lapmode.pdf" target="_blank" rel="noopener noreferrer">Overview Deck</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Focus-Follows-Power CPU Visualizer -->
+          <div class="project-visual">
+            <div class="visual-frame">
+              <div class="visual-bar">
+                <span class="visual-title">HYBRID CPU ROUTER // INTERACTIVE</span>
+                <span class="visual-badge" id="lapmode-mode-badge">BALANCED</span>
+              </div>
+
+              <div class="sim-controls" role="tablist" aria-label="Simulate focused application">
+                <button class="sim-tab is-active" type="button" role="tab" aria-selected="true" data-lapmode-scene="browser">Firefox</button>
+                <button class="sim-tab" type="button" role="tab" aria-selected="false" data-lapmode-scene="terminal">Ghostty PTY</button>
+                <button class="sim-tab" type="button" role="tab" aria-selected="false" data-lapmode-scene="build">lapmode -- cargo</button>
+              </div>
+
+              <div class="cpu-die" id="lapmode-die" data-scene="browser">
+                <div class="cpu-island cpu-island-p">
+                  <div class="island-head">
+                    <span class="island-label">P-CORE ISLAND [0-3]</span>
+                    <span class="island-stat" id="lapmode-p-stat">4.5 GHz // uclamp 768..1024</span>
+                  </div>
+                  <div class="core-row">
+                    <div class="core-cell core-p"><strong>P0</strong><span>TURBO</span></div>
+                    <div class="core-cell core-p"><strong>P1</strong><span>TURBO</span></div>
+                    <div class="core-cell core-p"><strong>P2</strong><span>TURBO</span></div>
+                    <div class="core-cell core-p"><strong>P3</strong><span>TURBO</span></div>
+                  </div>
+                  <div class="island-workload" id="lapmode-p-load">
+                    Focused: Firefox active tab (nice -5, epp=balance_performance)
+                  </div>
+                </div>
+
+                <div class="affinity-wall" id="lapmode-wall">
+                  <span id="lapmode-wall-label">HARD AFFINITY WALL</span>
+                </div>
+
+                <div class="cpu-island cpu-island-e">
+                  <div class="island-head">
+                    <span class="island-label">LP-E ISLAND [4-7] // NO L3</span>
+                    <span class="island-stat" id="lapmode-e-stat">epp=power // uclamp 0..384</span>
+                  </div>
+                  <div class="core-row">
+                    <div class="core-cell core-e"><strong>E4</strong><span class="e-tag">ECO</span></div>
+                    <div class="core-cell core-e"><strong>E5</strong><span class="e-tag">ECO</span></div>
+                    <div class="core-cell core-e"><strong>E6</strong><span class="e-tag">ECO</span></div>
+                    <div class="core-cell core-e"><strong>E7</strong><span class="e-tag">ECO</span></div>
+                  </div>
+                  <div class="island-workload" id="lapmode-e-load">
+                    Background: 28 idle tabs, Slack, Podman containers, background shells
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 02: FLING -->
+        <article id="project-fling" class="project-showcase project-showcase-reverse" data-repo="fling">
+          <div class="project-info">
+            <div class="project-meta-row">
+              <span class="tag tag-cyan">02 // DESKTOP WORKFLOW</span>
+              <span class="tag tag-outline">Rust + GTK4 + libadwaita</span>
+              <span class="repo-meta-live" data-repo-meta="fling"></span>
+            </div>
+
+            <div class="project-title-row">
+              <h3>fling</h3>
+              <span class="project-tagline">The missing share sheet for desktop Linux.</span>
+            </div>
+
+            <p class="project-desc">
+              Press <code>Ctrl+Alt+S</code> inside any PDF viewer, image viewer, or media player, or run <code>fling &lt;file&gt;</code> from a shell, to dispatch the open document to Telegram, Slack, WhatsApp, or any app straight across Flatpak sandboxes.
+            </p>
+
+            <div class="metrics-grid">
+              <div class="metric-box">
+                <div class="metric-val">Ctrl+Alt+S</div>
+                <div class="metric-lbl">GLOBAL TRIGGER</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-val accent-cyan">1 - 9</div>
+                <div class="metric-lbl">SINGLE-KEY SEND</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-val accent-emerald">Portal</div>
+                <div class="metric-lbl">FLATPAK SAFE</div>
+              </div>
+            </div>
+
+            <ul class="feature-list">
+              <li><strong>Active window file detection:</strong> grabs open files from GNOME Papers, Loupe, VLC, mpv, and LibreOffice via Shell bridge + <code>/proc</code>.</li>
+              <li><strong>Cross-sandbox handoff:</strong> direct Telegram <code>-sendpath</code> forwarding plus <code>org.freedesktop.portal.Documents</code> clipboard grants for Slack &amp; WhatsApp.</li>
+              <li><strong>Wayland drag-and-drop card:</strong> drag the top file card straight into any browser tab, plus GNOME Files right-click integration.</li>
+            </ul>
+
+            <div class="project-footer">
+              <div class="clone-box">
+                <code>git clone https://github.com/perkelelabs/fling</code>
+                <button class="copy-btn" type="button" data-copy="git clone https://github.com/perkelelabs/fling" aria-label="Copy fling clone command">Copy</button>
+              </div>
+              <div class="project-links">
+                <a class="link-primary" href="https://github.com/perkelelabs/fling" target="_blank" rel="noopener noreferrer">Repository -&gt;</a>
+                <a class="link-secondary" href="https://github.com/perkelelabs/fling/blob/main/docs/fling-pitch-deck.pdf" target="_blank" rel="noopener noreferrer">Pitch Deck</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-visual">
+            <div class="visual-frame visual-frame-fling">
+              <div class="visual-bar">
+                <span class="visual-title">GNOME / WAYLAND // NATIVE GTK4</span>
+                <span class="visual-badge badge-cyan">FLATPAK PORTALS</span>
+              </div>
+              <div class="fling-stage">
+                <img class="fling-shot" src="assets/fling-ui.png" alt="Fling native GTK4 share sheet showing fling-pitch-deck.pdf with keyboard shortcuts for Telegram, Slack, WhatsApp, Copy File, Show in Files, Copy Path, and Email" width="380" height="534" loading="lazy">
+              </div>
+              <div class="fling-caption">
+                <span><kbd>Enter</kbd> Share</span>
+                <span><kbd>1-9</kbd> Quick Dispatch</span>
+                <span><kbd>Drag</kbd> Drop to Browser</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 03: AGENT-STATUS -->
+        <article id="project-agent-status" class="project-showcase" data-repo="agent-status">
+          <div class="project-info">
+            <div class="project-meta-row">
+              <span class="tag tag-emerald">03 // CODING AGENT CLI</span>
+              <span class="tag tag-outline">Rust + gitoxide</span>
+              <span class="repo-meta-live" data-repo-meta="agent-status"></span>
+            </div>
+
+            <div class="project-title-row">
+              <h3>agent-status</h3>
+              <span class="project-tagline">One fast status line binary for coding agents.</span>
+            </div>
+
+            <p class="project-desc">
+              Unified status line renderer for <strong>Claude Code</strong> and <strong>Antigravity CLI (<code>agy</code>)</strong>, and automatic footer writer for <strong>Codex CLI</strong> from one shared JSON layout. Reads git directly with <code>gitoxide</code> against a strict deadline, spawns zero subprocesses, makes zero network calls, and never panics.
+            </p>
+
+            <div class="metrics-grid">
+              <div class="metric-box">
+                <div class="metric-val">0</div>
+                <div class="metric-lbl">SUBPROCESSES</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-val accent-emerald">250 ms</div>
+                <div class="metric-lbl">GIT DEADLINE</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-val accent-cyan">3 Agents</div>
+                <div class="metric-lbl">ONE CONFIG</div>
+              </div>
+            </div>
+
+            <ul class="feature-list">
+              <li><strong>Single static hot path:</strong> normalizes Claude Code &amp; <code>agy</code> stdin-JSON and renders ANSI in microseconds.</li>
+              <li><strong>Comment-preserving Codex install:</strong> maps your <code>lines</code> layout to <code>[tui].status_line</code> filtered to your installed <code>codex --version</code>.</li>
+              <li><strong>Zero-friction setup:</strong> run <code>agent-status install</code> to configure all detected agents with absolute binary paths.</li>
+            </ul>
+
+            <div class="project-footer">
+              <div class="clone-box">
+                <code>git clone https://github.com/perkelelabs/agent-status</code>
+                <button class="copy-btn" type="button" data-copy="git clone https://github.com/perkelelabs/agent-status" aria-label="Copy agent-status clone command">Copy</button>
+              </div>
+              <div class="project-links">
+                <a class="link-primary" href="https://github.com/perkelelabs/agent-status" target="_blank" rel="noopener noreferrer">Repository -&gt;</a>
+                <a class="link-secondary" href="https://github.com/perkelelabs/agent-status/blob/main/docs/design.md" target="_blank" rel="noopener noreferrer">Design Docs</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Agent-Status Terminal Preview -->
+          <div class="project-visual">
+            <div class="visual-frame">
+              <div class="visual-bar">
+                <span class="visual-title">LIVE STATUS LINE // PREVIEW</span>
+                <span class="visual-badge badge-emerald">ZERO SUBPROCESS</span>
+              </div>
+
+              <div class="sim-controls" role="tablist" aria-label="Select coding agent preview">
+                <button class="sim-tab is-active" type="button" role="tab" aria-selected="true" data-agent-tab="claude">Claude Code</button>
+                <button class="sim-tab" type="button" role="tab" aria-selected="false" data-agent-tab="agy">Antigravity (agy)</button>
+                <button class="sim-tab" type="button" role="tab" aria-selected="false" data-agent-tab="codex">Codex CLI</button>
+              </div>
+
+              <div class="terminal-window" id="agent-terminal">
+                <div class="terminal-top">
+                  <span class="term-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <span class="term-cmd" id="agent-cmd">$ agent-status --demo</span>
+                </div>
+
+                <div class="terminal-body" id="agent-output">
+                  <div class="ansi-line">
+                    <span class="ansi-cyan">agent-status/src</span>
+                    <span class="ansi-sep">|</span>
+                    <span class="ansi-green">&#9095; main*</span>
+                    <span class="ansi-sep">|</span>
+                    <span class="ansi-white">Unified agent status line</span>
+                  </div>
+                  <div class="ansi-line">
+                    <span class="ansi-amber">Opus 5 1M</span>
+                    <span class="ansi-sep">|</span>
+                    <span class="ansi-muted">max</span>
+                    <span class="ansi-sep">|</span>
+                    <span class="ansi-green">&#9609;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617; 17%</span>
+                    <span class="ansi-muted">168k/1M</span>
+                    <span class="ansi-sep">|</span>
+                    <span class="ansi-muted">5h 29% 2h14m · 7d 66% 3d11h</span>
+                    <span class="ansi-sep">|</span>
+                    <span class="ansi-white">$6.26</span>
+                    <span class="ansi-green">+587</span><span class="ansi-muted">/</span><span class="ansi-red">-26</span>
+                    <span class="ansi-muted">23m</span>
+                  </div>
+                </div>
+
+                <div class="terminal-meta">
+                  <div class="tmeta-row">
+                    <span class="tmeta-k">MODE</span>
+                    <span class="tmeta-v" id="agent-mode">External statusLine (stdin JSON -&gt; stdout ANSI)</span>
+                  </div>
+                  <div class="tmeta-row">
+                    <span class="tmeta-k">CONFIG</span>
+                    <span class="tmeta-v" id="agent-config">~/.claude/settings.json</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Dynamic extra public repos (populated automatically if new public repos appear on github.com/perkelelabs) -->
+        <div id="extra-repos-wrap" class="extra-repos" hidden>
+          <div class="extra-repos-head">
+            <span class="tag tag-outline">LIVE FROM GITHUB.COM/PERKELELABS</span>
+            <h3>More Public Repositories</h3>
+          </div>
+          <div id="extra-repos-grid" class="extra-repos-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MANIFESTO (SWISS EDITORIAL PAPER CONTRAST BAND) -->
+    <section id="manifesto" class="manifesto-section">
+      <div class="reg-grid-light" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="section-chrome section-chrome-light">
+          <div class="section-chrome-left">
+            <span class="sq" aria-hidden="true"></span>
+            <span>02 // THE MANIFESTO</span>
+          </div>
+          <div class="section-chrome-right">HOW WE ENGINEER</div>
+        </div>
+
+        <div class="manifesto-grid">
+          <div class="manifesto-intro">
+            <span class="tag tag-red">ENGINEERING PRINCIPLES</span>
+            <h2>Software that respects your silicon, your battery, and your keyboard.</h2>
+            <p class="manifesto-lead">
+              Most desktop tooling has drifted toward bloated runtimes, noisy menus, and half-baked configuration files. We build the opposite: sharp, single-purpose Rust binaries that hook directly into the OS and get out of your way.
+            </p>
+
+            <div class="manifesto-pull">
+              <strong>Common sense for systems tools:</strong><br>
+              Fast where you type and click.<br>
+              Invisible everywhere else.
+            </div>
+          </div>
+
+          <div class="principles-grid">
+            <article class="paper-card">
+              <div class="paper-card-top">
+                <span class="card-num">01</span>
+                <span class="tag tag-outline-light">RUST + LIBC</span>
+              </div>
+              <h3>Minimal Dependencies</h3>
+              <p>Prefer <code>std</code>, direct Linux syscalls, and hardware-free pure state machines with unit tests over sprawling dependency trees.</p>
+            </article>
+
+            <article class="paper-card">
+              <div class="paper-card-top">
+                <span class="card-num">02</span>
+                <span class="tag tag-outline-light">ZERO CONFIG</span>
+              </div>
+              <h3>Smart Defaults</h3>
+              <p>Follow window focus automatically, inspect open files via Wayland and <code>/proc</code>, and detect installed agents without manual lists.</p>
+            </article>
+
+            <article class="paper-card">
+              <div class="paper-card-top">
+                <span class="card-num">03</span>
+                <span class="tag tag-outline-light">PODMAN</span>
+              </div>
+              <h3>Clean Container Builds</h3>
+              <p>Compile and test inside rootless Podman containers with cached volumes so host machines stay spotless and builds stay reproducible.</p>
+            </article>
+
+            <article class="paper-card paper-card-dark">
+              <div class="paper-card-top">
+                <span class="card-num">04</span>
+                <span class="tag tag-emerald-dark">MIT OPEN SOURCE</span>
+              </div>
+              <h3>Zero Telemetry. Forever.</h3>
+              <p>Every tool is local-first, offline-safe, and openly audited at <strong>github.com/perkelelabs</strong>. No accounts, no tracking, no background phone-home.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STACK & OPEN SOURCE CTA -->
+    <section id="stack" class="stack-section">
+      <div class="reg-grid-dark" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="section-chrome">
+          <div class="section-chrome-left">
+            <span class="sq" aria-hidden="true"></span>
+            <span>03 // PLATFORM &amp; SOURCE</span>
+          </div>
+          <div class="section-chrome-right">OPEN SOURCE</div>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-panel">
+            <h3>Target Environment</h3>
+            <p>Designed, built, and daily-driven on modern Linux laptops.</p>
+            <div class="chip-cloud">
+              <span class="tech-chip">Rust</span>
+              <span class="tech-chip">Linux / Fedora</span>
+              <span class="tech-chip">GNOME / Wayland</span>
+              <span class="tech-chip">GTK4 + libadwaita</span>
+              <span class="tech-chip">Flatpak Portals</span>
+              <span class="tech-chip">tuned-ppd &amp; uclamp</span>
+              <span class="tech-chip">Intel / AMD RAPL</span>
+              <span class="tech-chip">gitoxide</span>
+              <span class="tech-chip">Rootless Podman</span>
+            </div>
+          </div>
+
+          <div class="cta-panel">
+            <div class="cta-kicker">BUILD WITH US</div>
+            <h3>Inspect the code. File an issue. Ship a PR.</h3>
+            <p>All public projects, architecture docs, pitch decks, and Containerfiles live openly under the Perkele Labs GitHub organization.</p>
+            <div class="cta-actions">
+              <a class="btn btn-primary" href="https://github.com/perkelelabs" target="_blank" rel="noopener noreferrer">
+                <span>github.com/perkelelabs</span>
+                <span class="arrow" aria-hidden="true">-&gt;</span>
+              </a>
+              <a class="btn btn-secondary" href="https://github.com/orgs/perkelelabs/repositories" target="_blank" rel="noopener noreferrer">
+                <span>All Repositories</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/favicon.svg" alt="" width="20" height="20">
+        <strong>PERKELE LABS</strong>
+        <span class="footer-sep">//</span>
+        <span>perkelelabs.com</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/perkelelabs/lapmode" target="_blank" rel="noopener noreferrer">lapmode</a>
+        <a href="https://github.com/perkelelabs/fling" target="_blank" rel="noopener noreferrer">fling</a>
+        <a href="https://github.com/perkelelabs/agent-status" target="_blank" rel="noopener noreferrer">agent-status</a>
+        <a href="https://github.com/perkelelabs" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+      <div class="footer-copy">MIT License // Made in Finland</div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
