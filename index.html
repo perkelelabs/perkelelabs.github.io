@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Perkele Labs // Sharp Systems Tools for Linux &amp; Coding Agents</title>
-  <meta name="description" content="Perkele Labs builds minimal, native Rust utilities for desktop Linux, Wayland, and coding agents: lapmode, fling, and agent-status. Zero bloat, zero telemetry, MIT open source.">
+  <meta name="description" content="Perkele Labs builds minimal, native Rust utilities for desktop Linux, Wayland, and coding agents: lapmode, fling, agent-status, and ledge. Zero bloat, zero telemetry, MIT open source.">
   <meta name="theme-color" content="#0A0B0E">
   <link rel="canonical" href="https://perkelelabs.com/">
 
@@ -19,7 +19,7 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Perkele Labs // Sharp Systems Tools for Linux &amp; Coding Agents">
-  <meta name="twitter:description" content="Minimal, native Rust utilities for desktop Linux, Wayland, and coding agents: lapmode, fling, and agent-status.">
+  <meta name="twitter:description" content="Minimal, native Rust utilities for desktop Linux, Wayland, and coding agents: lapmode, fling, agent-status, and ledge.">
   <meta name="twitter:image" content="https://perkelelabs.com/assets/og-image.png">
 
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
@@ -115,7 +115,7 @@
               </div>
               <div class="dossier-row">
                 <dt>PUBLIC REPOS</dt>
-                <dd id="org-repo-count">03</dd>
+                <dd id="org-repo-count">04</dd>
               </div>
               <div class="dossier-row">
                 <dt>LICENSE</dt>
@@ -138,6 +138,11 @@
                 <span class="jump-id">03</span>
                 <span class="jump-name">agent-status</span>
                 <span class="jump-tag">Agent CLI</span>
+              </a>
+              <a href="#project-ledge">
+                <span class="jump-id">04</span>
+                <span class="jump-name">ledge</span>
+                <span class="jump-tag">Drop Shelf</span>
               </a>
             </div>
           </aside>
@@ -473,6 +478,117 @@
           </div>
         </article>
 
+        <!-- PROJECT 04: LEDGE -->
+        <article id="project-ledge" class="project-showcase project-showcase-reverse" data-repo="ledge">
+          <div class="project-info">
+            <div class="project-meta-row">
+              <span class="tag tag-amber">04 // WAYLAND DROP SHELF</span>
+              <span class="tag tag-outline">Rust + GTK4</span>
+              <span class="repo-meta-live" data-repo-meta="ledge"></span>
+            </div>
+
+            <div class="project-title-row">
+              <h3>ledge</h3>
+              <span class="project-tagline">Floating drop shelf, live notifications, and recent files under the clock.</span>
+            </div>
+
+            <p class="project-desc">
+              Start dragging any file, image, or text snippet and <strong>ledge</strong> glides down flush underneath GNOME's top-center clock bar without stealing focus. Park items across workspaces, drop onto quick folder chips, or hover the clock bar for live notifications and recent files.
+            </p>
+
+            <div class="metrics-grid">
+              <div class="metric-box">
+                <div class="metric-val accent-amber">Meta.Dnd</div>
+                <div class="metric-lbl">AUTO DRAG REVEAL</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-val">~160 ms</div>
+                <div class="metric-lbl">CLOCK HOVER</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-val accent-emerald">GNOME 46-51</div>
+                <div class="metric-lbl">WAYLAND NATIVE</div>
+              </div>
+            </div>
+
+            <ul class="feature-list">
+              <li><strong>App -&gt; Out drop shelf:</strong> park multiple items while switching workspaces, drag one or <strong>Drag all</strong> out, or drop directly onto <code>Downloads</code>, <code>Desktop</code>, <code>Projects</code>, or <code>Home</code>.</li>
+              <li><strong>Live GNOME notifications &amp; recent files:</strong> hover the date &amp; clock bar to see active <code>MessageTray</code> alerts and drag thumbnails from recent files straight into any app.</li>
+              <li><strong>Always-in-Cmd+Tab Files:</strong> keeps GNOME Files (<code>Nautilus</code>) permanently reachable in <code>Cmd+Tab</code> even when zero Files windows are open.</li>
+            </ul>
+
+            <div class="project-footer">
+              <div class="clone-box">
+                <code>git clone https://github.com/perkelelabs/ledge</code>
+                <button class="copy-btn" type="button" data-copy="git clone https://github.com/perkelelabs/ledge" aria-label="Copy ledge clone command">Copy</button>
+              </div>
+              <div class="project-links">
+                <a class="link-primary" href="https://github.com/perkelelabs/ledge" target="_blank" rel="noopener noreferrer">Repository -&gt;</a>
+                <a class="link-secondary" href="https://github.com/perkelelabs/ledge#cli" target="_blank" rel="noopener noreferrer">CLI &amp; Architecture</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Ledge Clock-Bar & Drop Shelf Preview -->
+          <div class="project-visual">
+            <div class="visual-frame">
+              <div class="visual-bar">
+                <span class="visual-title">GNOME TOP BAR // INTERACTIVE</span>
+                <span class="visual-badge badge-amber" id="ledge-mode-badge">DRAG REVEAL</span>
+              </div>
+
+              <div class="sim-controls" role="tablist" aria-label="Select ledge interaction mode">
+                <button class="sim-tab is-active" type="button" role="tab" aria-selected="true" data-ledge-tab="drag">Drag Shelf</button>
+                <button class="sim-tab" type="button" role="tab" aria-selected="false" data-ledge-tab="hover">Clock Hover</button>
+                <button class="sim-tab" type="button" role="tab" aria-selected="false" data-ledge-tab="cmdtab">Cmd+Tab Files</button>
+              </div>
+
+              <div class="ledge-stage" id="ledge-stage" data-mode="drag">
+                <div class="gnome-topbar">
+                  <span class="topbar-dot">Activities</span>
+                  <span class="topbar-clock" id="ledge-clock">Sun 11:54 <span class="clock-pill">2</span></span>
+                  <span class="topbar-sys">Wi-Fi · 88%</span>
+                </div>
+
+                <div class="ledge-panel" id="ledge-panel">
+                  <div class="ledge-panel-head">
+                    <span class="ledge-panel-title" id="ledge-panel-title">DROP SHELF // 2 HELD ITEMS</span>
+                    <span class="ledge-panel-action" id="ledge-panel-action">Drag all -&gt;</span>
+                  </div>
+
+                  <div class="ledge-items" id="ledge-items">
+                    <div class="ledge-item">
+                      <span class="ledge-item-icon">PDF</span>
+                      <span class="ledge-item-text">
+                        <strong>release-notes.pdf</strong>
+                        <small>Parked from Papers · 1.4 MB</small>
+                      </span>
+                    </div>
+                    <div class="ledge-item">
+                      <span class="ledge-item-icon icon-img">PNG</span>
+                      <span class="ledge-item-text">
+                        <strong>architecture-v2.png</strong>
+                        <small>Parked from Browser · 420 KB</small>
+                      </span>
+                    </div>
+                  </div>
+
+                  <div class="ledge-folders" id="ledge-folders">
+                    <span class="folder-chip">Downloads</span>
+                    <span class="folder-chip">Desktop</span>
+                    <span class="folder-chip">Projects</span>
+                    <span class="folder-chip">Home</span>
+                  </div>
+                </div>
+
+                <div class="ledge-hint" id="ledge-hint">
+                  Meta.Dnd detected drag -&gt; shelf anchored flush under clock without stealing focus
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
         <!-- Dynamic extra public repos (populated automatically if new public repos appear on github.com/perkelelabs) -->
         <div id="extra-repos-wrap" class="extra-repos" hidden>
           <div class="extra-repos-head">
@@ -614,6 +730,7 @@
         <a href="https://github.com/perkelelabs/lapmode" target="_blank" rel="noopener noreferrer">lapmode</a>
         <a href="https://github.com/perkelelabs/fling" target="_blank" rel="noopener noreferrer">fling</a>
         <a href="https://github.com/perkelelabs/agent-status" target="_blank" rel="noopener noreferrer">agent-status</a>
+        <a href="https://github.com/perkelelabs/ledge" target="_blank" rel="noopener noreferrer">ledge</a>
         <a href="https://github.com/perkelelabs" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
       <div class="footer-copy">MIT License // Made in Finland</div>

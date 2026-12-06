@@ -223,7 +223,124 @@
   }
 
   /* ------------------------------------------------------------------------
-     3. Copy-to-Clipboard Buttons
+     3. Interactive ledge GNOME Drop Shelf Preview
+     ------------------------------------------------------------------------ */
+  const LEDGE_MODES = {
+    drag: {
+      badge: "DRAG REVEAL",
+      title: "DROP SHELF // 2 HELD ITEMS",
+      action: "Drag all ->",
+      items: [
+        { icon: "PDF", cls: "", name: "release-notes.pdf", sub: "Parked from Papers · 1.4 MB" },
+        { icon: "PNG", cls: "icon-img", name: "architecture-v2.png", sub: "Parked from Browser · 420 KB" },
+      ],
+      chips: ["Downloads", "Desktop", "Projects", "Home"],
+      hint: "Meta.Dnd detected drag -> shelf anchored flush under clock without stealing focus",
+    },
+    hover: {
+      badge: "CLOCK HOVER",
+      title: "NOTIFICATIONS + RECENT FILES",
+      action: "Clear all",
+      items: [
+        { icon: "MSG", cls: "icon-emerald", name: "Telegram · 1 new message", sub: "Live GNOME MessageTray · click to focus" },
+        { icon: "IMG", cls: "icon-img", name: "Screenshot-2026-12-06.png", sub: "Recent in Screenshots · drag into any app" },
+      ],
+      chips: ["Downloads", "Desktop", "Screenshots"],
+      hint: "Pointer hovered clock (~160 ms) -> live alerts + recent thumbnails glide down",
+    },
+    cmdtab: {
+      badge: "CMD+TAB PIN",
+      title: "APP SWITCHER // ALWAYS REACHABLE",
+      action: "0 windows -> launch",
+      items: [
+        { icon: "DIR", cls: "icon-amber", name: "Files (org.gnome.Nautilus)", sub: "Pinned in Cmd+Tab even with zero open windows" },
+        { icon: "SHL", cls: "icon-emerald", name: "ledge@perkelelabs.com", sub: "Ledge excluded from Cmd+Tab · hot-reload shim" },
+      ],
+      chips: ["Cmd+Tab -> Files", "Opt+L -> Toggle", "Wayland Native"],
+      hint: "GNOME Shell extension pins Files in Cmd+Tab and opens a window on select",
+    },
+  };
+
+  function initLedgePreview() {
+    const stage = document.getElementById("ledge-stage");
+    if (!stage) return;
+
+    const tabs = document.querySelectorAll("[data-ledge-tab]");
+    const badgeEl = document.getElementById("ledge-mode-badge");
+    const titleEl = document.getElementById("ledge-panel-title");
+    const actionEl = document.getElementById("ledge-panel-action");
+    const itemsEl = document.getElementById("ledge-items");
+    const foldersEl = document.getElementById("ledge-folders");
+    const hintEl = document.getElementById("ledge-hint");
+
+    function renderMode(key) {
+      const data = LEDGE_MODES[key];
+      if (!data) return;
+
+      stage.setAttribute("data-mode", key);
+      if (badgeEl) badgeEl.textContent = data.badge;
+      if (titleEl) titleEl.textContent = data.title;
+      if (actionEl) actionEl.textContent = data.action;
+      if (hintEl) hintEl.textContent = data.hint;
+
+      if (itemsEl) {
+        itemsEl.textContent = "";
+        data.items.forEach((it) => {
+          const row = document.createElement("div");
+          row.className = "ledge-item";
+
+          const icon = document.createElement("span");
+          icon.className = it.cls ? `ledge-item-icon ${it.cls}` : "ledge-item-icon";
+          icon.textContent = it.icon;
+
+          const text = document.createElement("span");
+          text.className = "ledge-item-text";
+          const strong = document.createElement("strong");
+          strong.textContent = it.name;
+          const small = document.createElement("small");
+          small.textContent = it.sub;
+          text.appendChild(strong);
+          text.appendChild(small);
+
+          row.appendChild(icon);
+          row.appendChild(text);
+          itemsEl.appendChild(row);
+        });
+      }
+
+      if (foldersEl) {
+        foldersEl.textContent = "";
+        data.chips.forEach((label) => {
+          const chip = document.createElement("span");
+          chip.className = "folder-chip";
+          chip.textContent = label;
+          foldersEl.appendChild(chip);
+        });
+      }
+
+      tabs.forEach((tab) => {
+        const active = tab.getAttribute("data-ledge-tab") === key;
+        tab.classList.toggle("is-active", active);
+        tab.setAttribute("aria-selected", active ? "true" : "false");
+      });
+    }
+
+    tabs.forEach((tab, idx) => {
+      tab.addEventListener("click", () => {
+        renderMode(tab.getAttribute("data-ledge-tab"));
+      });
+      tab.addEventListener("keydown", (e) => {
+        if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+        e.preventDefault();
+        const nextIdx = (idx + (e.key === "ArrowRight" ? 1 : -1) + tabs.length) % tabs.length;
+        tabs[nextIdx].focus();
+        renderMode(tabs[nextIdx].getAttribute("data-ledge-tab"));
+      });
+    });
+  }
+
+  /* ------------------------------------------------------------------------
+     4. Copy-to-Clipboard Buttons
      ------------------------------------------------------------------------ */
   function initCopyButtons() {
     const buttons = document.querySelectorAll("[data-copy]");
@@ -273,9 +390,9 @@
   /* ------------------------------------------------------------------------
      4. Progressive GitHub Org Metadata Sync (graceful, cached, public-only)
      ------------------------------------------------------------------------ */
-  const CACHE_KEY = "prklbs_gh_repos_v1";
+  const CACHE_KEY = "prklbs_gh_repos_v2";
   const CACHE_TTL_MS = 10 * 60 * 1000;
-  const FEATURED = new Set(["lapmode", "fling", "agent-status"]);
+  const FEATURED = new Set(["lapmode", "fling", "agent-status", "ledge"]);
   const SITE_REPOS = new Set(["perkelelabs.com", "perkelelabs.github.io", ".github"]);
 
   function formatRelativeDate(iso) {
@@ -390,6 +507,7 @@
   document.addEventListener("DOMContentLoaded", () => {
     initLapmodeSimulator();
     initAgentSwitcher();
+    initLedgePreview();
     initCopyButtons();
     syncGitHubRepos();
   });
