@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Perkele Labs // Sharp Systems Tools for Linux &amp; Coding Agents</title>
-  <meta name="description" content="Perkele Labs builds minimal, native Rust utilities for desktop Linux, Wayland, KVM, and coding agents: lapmode, fling, agent-status, ledge, agentleman, strudel, podium, bestlinkd, blinkpad, podman-dockerer, and smarterdns. Zero bloat, zero telemetry, MIT open source.">
+  <meta name="description" content="Perkele Labs builds 27 open-source native utilities for desktop Linux, Wayland, KVM, and coding agents: lapmode, fling, agent-status, ledge, urlsesam, senselscope, linktuner, harava, petlauncher, agentleman, strudel, podium, bestlinkd, and more. Zero bloat, zero telemetry, MIT open source.">
   <meta name="theme-color" content="#0A0B0E">
   <link rel="canonical" href="https://perkelelabs.com/">
 
@@ -13,13 +13,13 @@
   <meta property="og:url" content="https://perkelelabs.com/">
   <meta property="og:site_name" content="Perkele Labs">
   <meta property="og:title" content="Perkele Labs // Sharp Systems Tools for Linux &amp; Coding Agents">
-  <meta property="og:description" content="Minimal, native Rust utilities for desktop Linux, Wayland, and coding agents. Open source at github.com/perkelelabs.">
+  <meta property="og:description" content="27 minimal, native utilities for desktop Linux, Wayland, KVM, and coding agents: lapmode, fling, agent-status, ledge, urlsesam, senselscope, linktuner, harava, petlauncher, and more at github.com/perkelelabs.">
   <meta property="og:image" content="https://perkelelabs.com/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Perkele Labs // Sharp Systems Tools for Linux &amp; Coding Agents">
-  <meta name="twitter:description" content="Minimal, native Rust utilities for desktop Linux, Wayland, KVM, and coding agents: lapmode, fling, agent-status, ledge, agentleman, strudel, podium, bestlinkd, blinkpad, and more.">
+  <meta name="twitter:description" content="27 minimal, native utilities for desktop Linux, Wayland, KVM, and coding agents: lapmode, fling, agent-status, ledge, urlsesam, senselscope, linktuner, harava, petlauncher, and more.">
   <meta name="twitter:image" content="https://perkelelabs.com/assets/og-image.png">
 
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="css/style.css?v=3">
+  <link rel="stylesheet" href="css/style.css?v=4">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -116,7 +116,7 @@
               </div>
               <div class="dossier-row">
                 <dt>PUBLIC REPOS</dt>
-                <dd id="org-repo-count">11</dd>
+                <dd id="org-repo-count">27</dd>
               </div>
               <div class="dossier-row">
                 <dt>LICENSE</dt>
@@ -145,10 +145,20 @@
                 <span class="jump-name">ledge</span>
                 <span class="jump-tag">Drop Shelf</span>
               </a>
+              <a href="#project-urlsesam">
+                <span class="jump-id">05</span>
+                <span class="jump-name">urlsesam</span>
+                <span class="jump-tag">URL Router</span>
+              </a>
+              <a href="#project-senselscope">
+                <span class="jump-id">06</span>
+                <span class="jump-name">senselscope</span>
+                <span class="jump-tag">Haptic Scope</span>
+              </a>
               <a class="jump-wide" href="#catalog">
-                <span class="jump-id">05 - 11</span>
-                <span class="jump-name">+7 Systems &amp; Workstation Tools -&gt;</span>
-                <span class="jump-tag">agentleman · strudel · podium · bestlinkd · blinkpad · podman-dockerer · smarterdns</span>
+                <span class="jump-id">07 - 27</span>
+                <span class="jump-name">+21 Systems, Desktop &amp; CLI Tools -&gt;</span>
+                <span class="jump-tag">agentleman · strudel · linktuner · harava · petlauncher · podium · bestlinkd · +14 more</span>
               </a>
             </div>
           </aside>
@@ -595,23 +605,176 @@
           </div>
         </article>
 
-        <!-- SYSTEMS & WORKSTATION CATALOG (PROJECTS 05 - 11) -->
+        <!-- PROJECT 05: URLSESAM -->
+        <article id="project-urlsesam" class="project-showcase" data-repo="urlsesam">
+          <div class="project-info">
+            <div class="project-meta-row">
+              <span class="tag tag-cyan">05 // LINUX URL ROUTER</span>
+              <span class="tag tag-outline">Rust + GTK4 + libadwaita</span>
+              <span class="repo-meta-live" data-repo-meta="urlsesam"></span>
+            </div>
+
+            <div class="project-title-row">
+              <h3>urlsesam</h3>
+              <span class="project-tagline">Open Sesame for every link you click.</span>
+            </div>
+
+            <p class="project-desc">
+              System default web browser URL router for Linux that unwraps redirects, strips tracking parameters, evaluates ordered if-this-then-that rules, and hands off via <code>exec</code> to the exact Firefox Profile Group, Chromium profile, or external command.
+            </p>
+
+            <div class="metrics-grid">
+              <div class="metric-box">
+                <div class="metric-val">&lt; 5 ms</div>
+                <div class="metric-lbl">ZERO-GTK ROUTE</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-val accent-cyan">1 - 9</div>
+                <div class="metric-lbl">QUICK PICKER</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-val accent-emerald">Portal</div>
+                <div class="metric-lbl">FLATPAK SAFE</div>
+              </div>
+            </div>
+
+            <ul class="feature-list">
+              <li><strong>Modern Firefox Profile Groups &amp; browser discovery:</strong> reads <code>Profile Groups/*.sqlite</code>, legacy <code>profiles.ini</code>, and Chromium/Brave/Vivaldi/Edge profiles automatically.</li>
+              <li><strong>URL cleaning before matching:</strong> unwraps redirect wrappers (<code>google.com/url</code>, <code>slack-redir.net</code>, SafeLinks) and strips tracking parameters (<code>utm_*</code>, <code>fbclid</code>, <code>gclid</code>) before rules run.</li>
+              <li><strong>Native GTK4/Libadwaita GUI &amp; Wayland focus bridge:</strong> inspect <code>Rules</code>, <code>Recent</code> links, and <code>Quick Picker</code> while preserving or minting <code>XDG_ACTIVATION_TOKEN</code> across Flatpak portals.</li>
+            </ul>
+
+            <div class="project-footer">
+              <div class="clone-box">
+                <code>git clone https://github.com/perkelelabs/urlsesam</code>
+                <button class="copy-btn" type="button" data-copy="git clone https://github.com/perkelelabs/urlsesam" aria-label="Copy urlsesam clone command">Copy</button>
+              </div>
+              <div class="project-links">
+                <a class="link-primary" href="https://github.com/perkelelabs/urlsesam" target="_blank" rel="noopener noreferrer">Repository -&gt;</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive URLSesam Rules & Quick Picker Preview -->
+          <div class="project-visual">
+            <div class="visual-frame">
+              <div class="visual-bar">
+                <span class="visual-title">GNOME / WAYLAND // NATIVE GTK4</span>
+                <span class="visual-badge badge-cyan">RULES + PICKER</span>
+              </div>
+
+              <div class="sim-controls sim-controls-2" role="tablist" aria-label="Select URLSesam view">
+                <button class="sim-tab is-active" type="button" role="tab" aria-selected="true" data-urlsesam-tab="rules">Rules GUI</button>
+                <button class="sim-tab" type="button" role="tab" aria-selected="false" data-urlsesam-tab="picker">Quick Picker</button>
+              </div>
+
+              <div class="urlsesam-stage" id="urlsesam-stage" data-view="rules">
+                <img id="urlsesam-shot" class="urlsesam-shot" src="assets/urlsesam-rules.png" width="780" height="700" alt="URLSesam native GTK4 Rules GUI showing routing rules and live URL tester" loading="lazy">
+              </div>
+
+              <div class="fling-caption">
+                <span><kbd>If -&gt; Then</kbd> Ordered Rules</span>
+                <span><kbd>1-9</kbd> Quick Picker</span>
+                <span><kbd>exec</kbd> Zero-GTK Fast Path</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 06: SENSELSCOPE -->
+        <article id="project-senselscope" class="project-showcase project-showcase-reverse" data-repo="senselscope">
+          <div class="project-info">
+            <div class="project-meta-row">
+              <span class="tag tag-red">06 // HAPTIC TOUCHPAD SCOPE</span>
+              <span class="tag tag-outline">Rust + libc</span>
+              <span class="repo-meta-live" data-repo-meta="senselscope"></span>
+            </div>
+
+            <div class="project-title-row">
+              <h3>senselscope</h3>
+              <span class="project-tagline">Read-only HID oscilloscope for Sensel/Cirque touchpads.</span>
+            </div>
+
+            <p class="project-desc">
+              Strictly read-only Linux HID/evdev inspector and live capacitive + force heatmap visualizer for Sensel/Cirque haptic touchpads (<code>2C2F:*</code>, tested on ThinkPad X1 Carbon Gen 14 <code>AN1</code>). Opens <code>/dev/hidraw*</code> non-exclusively so <code>libinput</code> and TrackPoint daemons keep operating normally.
+            </p>
+
+            <div class="metrics-grid">
+              <div class="metric-box">
+                <div class="metric-val">20 x 30</div>
+                <div class="metric-lbl">MUTUAL-CAP GRID</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-val accent-amber">10</div>
+                <div class="metric-lbl">FORCE SENSORS</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-val accent-emerald">Read-Only</div>
+                <div class="metric-lbl">0 REGISTER WRITES</div>
+              </div>
+            </div>
+
+            <ul class="feature-list">
+              <li><strong>Live terminal oscilloscope (<code>senselscope tui</code>):</strong> 24-bit truecolor heatmap, 10 perimeter force sensors (<code>F0..F9</code>), and live <code>evdev</code> <code>FINGER</code> vs. <code>MT_TOOL_PALM</code> overlay.</li>
+              <li><strong>Zero-dependency web scope (<code>senselscope web</code>):</strong> localhost HTTP + SSE server with HTML5 Canvas heatmap, row/column capacitance profiles, force sparklines, and tare.</li>
+              <li><strong>Hardware telemetry &amp; frame capture (<code>info</code> / <code>regs</code> / <code>capture</code>):</strong> decodes firmware geometry, TrackPoint 3HB click forces, and enforces bit-7 read-only wire commands.</li>
+            </ul>
+
+            <div class="project-footer">
+              <div class="clone-box">
+                <code>git clone https://github.com/perkelelabs/senselscope</code>
+                <button class="copy-btn" type="button" data-copy="git clone https://github.com/perkelelabs/senselscope" aria-label="Copy senselscope clone command">Copy</button>
+              </div>
+              <div class="project-links">
+                <a class="link-primary" href="https://github.com/perkelelabs/senselscope" target="_blank" rel="noopener noreferrer">Repository -&gt;</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-visual">
+            <div class="visual-frame">
+              <div class="visual-bar">
+                <span class="visual-title">HID 0xFF00 // REPORT ID 9</span>
+                <span class="visual-badge badge-emerald">STRICT READ-ONLY</span>
+              </div>
+              <div class="senselscope-stage">
+                <img class="senselscope-diagram" src="assets/senselscope-demo.svg" width="920" height="520" alt="senselscope ThinkPad X1 Carbon Gen 14 Sensel touchpad 20x30 capacitive grid and 10 perimeter force sensors layout" loading="lazy">
+              </div>
+              <div class="fling-caption">
+                <span><code>senselscope tui</code></span>
+                <span><code>senselscope web</code></span>
+                <span><code>senselscope regs</code></span>
+                <span><code>senselscope capture</code></span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- SYSTEMS, DESKTOP & CLI CATALOG (PROJECTS 07 - 27) -->
         <div id="catalog" class="catalog-wrap">
           <div class="catalog-head">
             <div class="catalog-head-meta">
-              <span class="tag tag-outline">05 - 11 // SYSTEMS &amp; WORKSTATION CATALOG</span>
+              <span class="tag tag-outline">07 - 27 // SYSTEMS, DESKTOP &amp; CLI CATALOG</span>
               <h3>More native tools from the lab.</h3>
             </div>
             <p class="catalog-sub">
-              Daemons, KVM managers, Wayland helpers, and hardware utilities built to solve daily ThinkPad and Fedora workstation friction.
+              Daemons, watchdogs, KVM managers, Wayland helpers, network probes, and CLI utilities built to solve daily workstation friction.
             </p>
           </div>
 
+          <div class="catalog-filters" role="group" aria-label="Filter catalog by category">
+            <button class="filter-btn is-active" type="button" data-catalog-filter="all" aria-pressed="true">All (21)</button>
+            <button class="filter-btn" type="button" data-catalog-filter="desktop" aria-pressed="false">Desktop &amp; GNOME (8)</button>
+            <button class="filter-btn" type="button" data-catalog-filter="systems" aria-pressed="false">Systems &amp; Watchdogs (5)</button>
+            <button class="filter-btn" type="button" data-catalog-filter="network" aria-pressed="false">Networking (4)</button>
+            <button class="filter-btn" type="button" data-catalog-filter="cli" aria-pressed="false">CLI &amp; Tooling (4)</button>
+          </div>
+
           <div class="catalog-grid">
-            <!-- 05: AGENTLEMAN -->
-            <article id="project-agentleman" class="catalog-card" data-repo="agentleman">
+            <!-- 07: AGENTLEMAN -->
+            <article id="project-agentleman" class="catalog-card" data-repo="agentleman" data-category="systems">
               <div class="catalog-card-top">
-                <span class="tag tag-red">05 // CLOSED-LID GUARD</span>
+                <span class="tag tag-red">07 // CLOSED-LID GUARD</span>
                 <span class="tag tag-outline">Rust + zbus</span>
                 <span class="repo-meta-live" data-repo-meta="agentleman"></span>
               </div>
@@ -636,10 +799,10 @@
               </div>
             </article>
 
-            <!-- 06: STRUDEL -->
-            <article id="project-strudel" class="catalog-card" data-repo="strudel">
+            <!-- 08: STRUDEL -->
+            <article id="project-strudel" class="catalog-card" data-repo="strudel" data-category="systems">
               <div class="catalog-card-top">
-                <span class="tag tag-cyan">06 // MACOS KVM MANAGER</span>
+                <span class="tag tag-cyan">08 // MACOS KVM MANAGER</span>
                 <span class="tag tag-outline">Rust + GTK4 + KVM</span>
                 <span class="repo-meta-live" data-repo-meta="strudel"></span>
               </div>
@@ -664,10 +827,38 @@
               </div>
             </article>
 
-            <!-- 07: PODIUM -->
-            <article id="project-podium" class="catalog-card" data-repo="podium">
+            <!-- 09: LINKTUNER -->
+            <article id="project-linktuner" class="catalog-card" data-repo="linktuner" data-category="network">
               <div class="catalog-card-top">
-                <span class="tag tag-amber">07 // PROJECTOR SAFE MODE</span>
+                <span class="tag tag-emerald">09 // LINK BENCHMARK</span>
+                <span class="tag tag-outline">Rust + CLI</span>
+                <span class="repo-meta-live" data-repo-meta="linktuner"></span>
+              </div>
+              <div class="catalog-title-row">
+                <h4>linktuner</h4>
+                <span class="catalog-tagline">Find the best spot for your router.</span>
+              </div>
+              <p class="catalog-desc">
+                Interactive Linux terminal benchmark that compares router placements and antenna angles across Wi-Fi and cellular links, scoring each spot out of 100 by download throughput, latency, jitter, packet loss, and live signal strength.
+              </p>
+              <div class="catalog-chips">
+                <span>0-100 Score</span>
+                <span>Throughput + Jitter</span>
+                <span>Wi-Fi &amp; 5G Signal</span>
+              </div>
+              <div class="catalog-footer">
+                <div class="clone-box clone-box-sm">
+                  <code>git clone https://github.com/perkelelabs/linktuner</code>
+                  <button class="copy-btn" type="button" data-copy="git clone https://github.com/perkelelabs/linktuner" aria-label="Copy linktuner clone command">Copy</button>
+                </div>
+                <a class="link-primary" href="https://github.com/perkelelabs/linktuner" target="_blank" rel="noopener noreferrer">Repo -&gt;</a>
+              </div>
+            </article>
+
+            <!-- 10: PODIUM -->
+            <article id="project-podium" class="catalog-card" data-repo="podium" data-category="desktop">
+              <div class="catalog-card-top">
+                <span class="tag tag-amber">10 // PROJECTOR SAFE MODE</span>
                 <span class="tag tag-outline">Rust + GTK4</span>
                 <span class="repo-meta-live" data-repo-meta="podium"></span>
               </div>
@@ -692,10 +883,66 @@
               </div>
             </article>
 
-            <!-- 08: BESTLINKD -->
-            <article id="project-bestlinkd" class="catalog-card" data-repo="bestlinkd">
+            <!-- 11: PETLAUNCHER -->
+            <article id="project-petlauncher" class="catalog-card" data-repo="petlauncher" data-category="desktop">
               <div class="catalog-card-top">
-                <span class="tag tag-emerald">08 // UPLINK STEERING</span>
+                <span class="tag tag-cyan">11 // WAYLAND LAUNCHER</span>
+                <span class="tag tag-outline">Rust + GTK4 + libadwaita</span>
+                <span class="repo-meta-live" data-repo-meta="petlauncher"></span>
+              </div>
+              <div class="catalog-title-row">
+                <h4>petlauncher</h4>
+                <span class="catalog-tagline">Application launcher, calculator, and snippet manager for GNOME.</span>
+              </div>
+              <p class="catalog-desc">
+                Native Rust + GTK4/libadwaita launcher for GNOME on Wayland featuring application and settings search, unit and currency conversion, world time zones, file index search, a WordNet dictionary, and custom shortcuts and snippets.
+              </p>
+              <div class="catalog-chips">
+                <span>Apps &amp; Files</span>
+                <span>Calc + Currency</span>
+                <span>Dictionary &amp; Snippets</span>
+              </div>
+              <div class="catalog-footer">
+                <div class="clone-box clone-box-sm">
+                  <code>git clone https://github.com/perkelelabs/petlauncher</code>
+                  <button class="copy-btn" type="button" data-copy="git clone https://github.com/perkelelabs/petlauncher" aria-label="Copy petlauncher clone command">Copy</button>
+                </div>
+                <a class="link-primary" href="https://github.com/perkelelabs/petlauncher" target="_blank" rel="noopener noreferrer">Repo -&gt;</a>
+              </div>
+            </article>
+
+            <!-- 12: HARAVA -->
+            <article id="project-harava" class="catalog-card" data-repo="harava" data-category="desktop">
+              <div class="catalog-card-top">
+                <span class="tag tag-amber">12 // DISK CLEANER</span>
+                <span class="tag tag-outline">Rust + GNOME</span>
+                <span class="repo-meta-live" data-repo-meta="harava"></span>
+              </div>
+              <div class="catalog-title-row">
+                <h4>harava</h4>
+                <span class="catalog-tagline">Safe disk cleaner for developer machines.</span>
+              </div>
+              <p class="catalog-desc">
+                Dry-run-first cleaner that reclaims space from old Cargo <code>target/</code> directories, <code>node_modules</code>, Python virtual environments, merged git worktrees, unused Podman images, and Go build caches, paired with a GNOME top-bar menu.
+              </p>
+              <div class="catalog-chips">
+                <span>Dry-Run Default</span>
+                <span>Target + Worktrees</span>
+                <span>GNOME Top Bar</span>
+              </div>
+              <div class="catalog-footer">
+                <div class="clone-box clone-box-sm">
+                  <code>git clone https://github.com/perkelelabs/harava</code>
+                  <button class="copy-btn" type="button" data-copy="git clone https://github.com/perkelelabs/harava" aria-label="Copy harava clone command">Copy</button>
+                </div>
+                <a class="link-primary" href="https://github.com/perkelelabs/harava" target="_blank" rel="noopener noreferrer">Repo -&gt;</a>
+              </div>
+            </article>
+
+            <!-- 13: BESTLINKD -->
+            <article id="project-bestlinkd" class="catalog-card" data-repo="bestlinkd" data-category="network">
+              <div class="catalog-card-top">
+                <span class="tag tag-emerald">13 // UPLINK STEERING</span>
                 <span class="tag tag-outline">Rust + libc</span>
                 <span class="repo-meta-live" data-repo-meta="bestlinkd"></span>
               </div>
@@ -720,10 +967,66 @@
               </div>
             </article>
 
-            <!-- 09: BLINKPAD -->
-            <article id="project-blinkpad" class="catalog-card" data-repo="blinkpad">
+            <!-- 14: GNOME-FREEZE-WATCH -->
+            <article id="project-gnome-freeze-watch" class="catalog-card" data-repo="gnome-freeze-watch" data-category="systems">
               <div class="catalog-card-top">
-                <span class="tag tag-red">09 // THINKPAD HARDWARE</span>
+                <span class="tag tag-red">14 // COMPOSITOR WATCHDOG</span>
+                <span class="tag tag-outline">Rust + std</span>
+                <span class="repo-meta-live" data-repo-meta="gnome-freeze-watch"></span>
+              </div>
+              <div class="catalog-title-row">
+                <h4>gnome-freeze-watch</h4>
+                <span class="catalog-tagline">Detects GNOME Shell &amp; KMS stalls with local mail reports.</span>
+              </div>
+              <p class="catalog-desc">
+                Zero-dependency watchdog daemon that pings <code>org.gnome.Shell</code> over a pure-<code>std</code> D-Bus client, captures 50 ms burst samples of <code>KMS thread</code> kernel waits, PSI pressure, and Intel <code>xe</code> GPU frequencies, and mails diagnostics on stalls.
+              </p>
+              <div class="catalog-chips">
+                <span>Pure-std D-Bus</span>
+                <span>KMS + PSI Sampler</span>
+                <span>Local Mail Alerts</span>
+              </div>
+              <div class="catalog-footer">
+                <div class="clone-box clone-box-sm">
+                  <code>git clone https://github.com/perkelelabs/gnome-freeze-watch</code>
+                  <button class="copy-btn" type="button" data-copy="git clone https://github.com/perkelelabs/gnome-freeze-watch" aria-label="Copy gnome-freeze-watch clone command">Copy</button>
+                </div>
+                <a class="link-primary" href="https://github.com/perkelelabs/gnome-freeze-watch" target="_blank" rel="noopener noreferrer">Repo -&gt;</a>
+              </div>
+            </article>
+
+            <!-- 15: FIREFOX-WATCHDOGE -->
+            <article id="project-firefox-watchdoge" class="catalog-card" data-repo="firefox-watchdoge" data-category="systems">
+              <div class="catalog-card-top">
+                <span class="tag tag-red">15 // BROWSER WATCHDOG</span>
+                <span class="tag tag-outline">Rust + std</span>
+                <span class="repo-meta-live" data-repo-meta="firefox-watchdoge"></span>
+              </div>
+              <div class="catalog-title-row">
+                <h4>firefox-watchdoge</h4>
+                <span class="catalog-tagline">Recovers leaking Firefox RDD processes without closing tabs.</span>
+              </div>
+              <p class="catalog-desc">
+                Zero-crate extensible watchdog daemon that scans <code>/proc</code> for Firefox <code>RDD Process</code> <code>eventfd</code> and file-descriptor leaks, terminates leaking children gracefully so Firefox respawns them on demand, and reports via local mail.
+              </p>
+              <div class="catalog-chips">
+                <span>Zero Dependencies</span>
+                <span>RDD FD-Leak Guard</span>
+                <span>Keeps Tabs Open</span>
+              </div>
+              <div class="catalog-footer">
+                <div class="clone-box clone-box-sm">
+                  <code>git clone https://github.com/perkelelabs/firefox-watchdoge</code>
+                  <button class="copy-btn" type="button" data-copy="git clone https://github.com/perkelelabs/firefox-watchdoge" aria-label="Copy firefox-watchdoge clone command">Copy</button>
+                </div>
+                <a class="link-primary" href="https://github.com/perkelelabs/firefox-watchdoge" target="_blank" rel="noopener noreferrer">Repo -&gt;</a>
+              </div>
+            </article>
+
+            <!-- 16: BLINKPAD -->
+            <article id="project-blinkpad" class="catalog-card" data-repo="blinkpad" data-category="systems">
+              <div class="catalog-card-top">
+                <span class="tag tag-red">16 // THINKPAD HARDWARE</span>
                 <span class="tag tag-outline">Rust + libc</span>
                 <span class="repo-meta-live" data-repo-meta="blinkpad"></span>
               </div>
@@ -748,10 +1051,234 @@
               </div>
             </article>
 
-            <!-- 10: PODMAN-DOCKERER -->
-            <article id="project-podman-dockerer" class="catalog-card" data-repo="podman-dockerer">
+            <!-- 17: REKTANGEL -->
+            <article id="project-rektangel" class="catalog-card" data-repo="rektangel" data-category="desktop">
               <div class="catalog-card-top">
-                <span class="tag tag-cyan">10 // CONTAINER TOOLING</span>
+                <span class="tag tag-cyan">17 // WINDOW TILING</span>
+                <span class="tag tag-outline">TypeScript + GNOME</span>
+                <span class="repo-meta-live" data-repo-meta="rektangel"></span>
+              </div>
+              <div class="catalog-title-row">
+                <h4>rektangel</h4>
+                <span class="catalog-tagline">Zero-animation keyboard window snapping for GNOME.</span>
+              </div>
+              <p class="catalog-desc">
+                Moves, snaps, shows, and resizes GNOME windows instantly via keyboard shortcuts in tribute to Rectangle on macOS. Built with zero transition animations and instant repeat responsiveness so rapid key hammering never stalls.
+              </p>
+              <div class="catalog-chips">
+                <span>Rectangle Tribute</span>
+                <span>Zero Animations</span>
+                <span>GNOME Shell</span>
+              </div>
+              <div class="catalog-footer">
+                <div class="clone-box clone-box-sm">
+                  <code>git clone https://github.com/perkelelabs/rektangel</code>
+                  <button class="copy-btn" type="button" data-copy="git clone https://github.com/perkelelabs/rektangel" aria-label="Copy rektangel clone command">Copy</button>
+                </div>
+                <a class="link-primary" href="https://github.com/perkelelabs/rektangel" target="_blank" rel="noopener noreferrer">Repo -&gt;</a>
+              </div>
+            </article>
+
+            <!-- 18: LEIKE -->
+            <article id="project-leike" class="catalog-card" data-repo="leike" data-category="desktop">
+              <div class="catalog-card-top">
+                <span class="tag tag-cyan">18 // CLIPBOARD HISTORY</span>
+                <span class="tag tag-outline">TypeScript + GNOME</span>
+                <span class="repo-meta-live" data-repo-meta="leike"></span>
+              </div>
+              <div class="catalog-title-row">
+                <h4>leike</h4>
+                <span class="catalog-tagline">Persistent Raycast-style clipboard history for GNOME.</span>
+              </div>
+              <p class="catalog-desc">
+                Keeps text and image clipboard history across logouts with instant fuzzy search, pinning, day grouping, and smart <code>Super+C/V/X</code> shortcut routing that translates copy/paste keys cleanly between GUI apps and terminals.
+              </p>
+              <div class="catalog-chips">
+                <span>Text + Images</span>
+                <span>Super+C / V / X</span>
+                <span>Fuzzy Search</span>
+              </div>
+              <div class="catalog-footer">
+                <div class="clone-box clone-box-sm">
+                  <code>git clone https://github.com/perkelelabs/leike</code>
+                  <button class="copy-btn" type="button" data-copy="git clone https://github.com/perkelelabs/leike" aria-label="Copy leike clone command">Copy</button>
+                </div>
+                <a class="link-primary" href="https://github.com/perkelelabs/leike" target="_blank" rel="noopener noreferrer">Repo -&gt;</a>
+              </div>
+            </article>
+
+            <!-- 19: WIN-APP-SWITCHER -->
+            <article id="project-win-app-switcher" class="catalog-card" data-repo="win-app-switcher" data-category="desktop">
+              <div class="catalog-card-top">
+                <span class="tag tag-amber">19 // WINDOWS SWITCHER</span>
+                <span class="tag tag-outline">Rust + Win32</span>
+                <span class="repo-meta-live" data-repo-meta="win-app-switcher"></span>
+              </div>
+              <div class="catalog-title-row">
+                <h4>win-app-switcher</h4>
+                <span class="catalog-tagline">macOS-style application switching for Windows.</span>
+              </div>
+              <p class="catalog-desc">
+                Brings one-icon-per-app <code>Win+Tab</code> switching and <code>Win+&sect;</code> / <code>Win+`</code> per-app window cycling to Windows. A quick tap switches instantaneously with no dialog, while holding opens the switcher with <code>Win+Q/W</code> close shortcuts.
+              </p>
+              <div class="catalog-chips">
+                <span>Win+Tab Per-App</span>
+                <span>Instant Tap Switch</span>
+                <span>Single Binary</span>
+              </div>
+              <div class="catalog-footer">
+                <div class="clone-box clone-box-sm">
+                  <code>git clone https://github.com/perkelelabs/win-app-switcher</code>
+                  <button class="copy-btn" type="button" data-copy="git clone https://github.com/perkelelabs/win-app-switcher" aria-label="Copy win-app-switcher clone command">Copy</button>
+                </div>
+                <a class="link-primary" href="https://github.com/perkelelabs/win-app-switcher" target="_blank" rel="noopener noreferrer">Repo -&gt;</a>
+              </div>
+            </article>
+
+            <!-- 20: TIIVIS -->
+            <article id="project-tiivis" class="catalog-card" data-repo="tiivis" data-category="desktop">
+              <div class="catalog-card-top">
+                <span class="tag tag-cyan">20 // TOP BAR DENSITY</span>
+                <span class="tag tag-outline">GNOME Shell</span>
+                <span class="repo-meta-live" data-repo-meta="tiivis"></span>
+              </div>
+              <div class="catalog-title-row">
+                <h4>tiivis</h4>
+                <span class="catalog-tagline">Tighter top bar icon spacing in GNOME Shell.</span>
+              </div>
+              <p class="catalog-desc">
+                Lightweight GNOME Shell extension that trims horizontal padding around top-bar indicator buttons from 24 px down to 12 px (8 px when crowded) without disturbing the system status cluster.
+              </p>
+              <div class="catalog-chips">
+                <span>CSS Only</span>
+                <span>Zero Settings</span>
+                <span>GNOME Wayland</span>
+              </div>
+              <div class="catalog-footer">
+                <div class="clone-box clone-box-sm">
+                  <code>git clone https://github.com/perkelelabs/tiivis</code>
+                  <button class="copy-btn" type="button" data-copy="git clone https://github.com/perkelelabs/tiivis" aria-label="Copy tiivis clone command">Copy</button>
+                </div>
+                <a class="link-primary" href="https://github.com/perkelelabs/tiivis" target="_blank" rel="noopener noreferrer">Repo -&gt;</a>
+              </div>
+            </article>
+
+            <!-- 21: GNOME-FOCUS-PLEASE -->
+            <article id="project-gnome-focus-please" class="catalog-card" data-repo="gnome-focus-please" data-category="desktop">
+              <div class="catalog-card-top">
+                <span class="tag tag-cyan">21 // WINDOW FOCUS</span>
+                <span class="tag tag-outline">JavaScript + GNOME</span>
+                <span class="repo-meta-live" data-repo-meta="gnome-focus-please"></span>
+              </div>
+              <div class="catalog-title-row">
+                <h4>gnome-focus-please</h4>
+                <span class="catalog-tagline">Focus new and demanding windows immediately.</span>
+              </div>
+              <p class="catalog-desc">
+                Eliminates GNOME's <em>"Window is ready"</em> notifications by granting immediate focus and raising newly opened or attention-requesting windows across workspaces while staying silent whenever Overview is open.
+              </p>
+              <div class="catalog-chips">
+                <span>No "Is Ready" Toast</span>
+                <span>Cross-Workspace</span>
+                <span>Overview-Aware</span>
+              </div>
+              <div class="catalog-footer">
+                <div class="clone-box clone-box-sm">
+                  <code>git clone https://github.com/perkelelabs/gnome-focus-please</code>
+                  <button class="copy-btn" type="button" data-copy="git clone https://github.com/perkelelabs/gnome-focus-please" aria-label="Copy gnome-focus-please clone command">Copy</button>
+                </div>
+                <a class="link-primary" href="https://github.com/perkelelabs/gnome-focus-please" target="_blank" rel="noopener noreferrer">Repo -&gt;</a>
+              </div>
+            </article>
+
+            <!-- 22: PINGO -->
+            <article id="project-pingo" class="catalog-card" data-repo="pingo" data-category="network">
+              <div class="catalog-card-top">
+                <span class="tag tag-emerald">22 // ICMP LATENCY BAR</span>
+                <span class="tag tag-outline">Rust + libc</span>
+                <span class="repo-meta-live" data-repo-meta="pingo"></span>
+              </div>
+              <div class="catalog-title-row">
+                <h4>pingo</h4>
+                <span class="catalog-tagline">Ping a host and see latency as a live bar.</span>
+              </div>
+              <p class="catalog-desc">
+                Minimal Linux ping tool using unprivileged ICMP datagram sockets with <code>libc</code> as its only dependency. Renders every reply as a color-coded Unicode block bar (1 char per 4 ms, eighth-block sub-ms steps, or <code>--ascii</code> x's).
+              </p>
+              <div class="catalog-chips">
+                <span>Unprivileged ICMP</span>
+                <span>0.5 ms Resolution</span>
+                <span>libc Only</span>
+              </div>
+              <div class="catalog-footer">
+                <div class="clone-box clone-box-sm">
+                  <code>git clone https://github.com/perkelelabs/pingo</code>
+                  <button class="copy-btn" type="button" data-copy="git clone https://github.com/perkelelabs/pingo" aria-label="Copy pingo clone command">Copy</button>
+                </div>
+                <a class="link-primary" href="https://github.com/perkelelabs/pingo" target="_blank" rel="noopener noreferrer">Repo -&gt;</a>
+              </div>
+            </article>
+
+            <!-- 23: OPEN -->
+            <article id="project-open" class="catalog-card" data-repo="open" data-category="cli">
+              <div class="catalog-card-top">
+                <span class="tag tag-amber">23 // SHELL UTILITY</span>
+                <span class="tag tag-outline">Bash</span>
+                <span class="repo-meta-live" data-repo-meta="open"></span>
+              </div>
+              <div class="catalog-title-row">
+                <h4>open</h4>
+                <span class="catalog-tagline">macOS-style open command for Linux.</span>
+              </div>
+              <p class="catalog-desc">
+                Reliable replacement where <code>xdg-open</code> falls short: handles <code>open .</code>, multiple targets, <code>-R</code> reveal in file manager, <code>-a</code> app launches, and automatic D-Bus/Wayland session recovery inside tmux or stripped subshells.
+              </p>
+              <div class="catalog-chips">
+                <span>open . &amp; -R Reveal</span>
+                <span>Multi-Target</span>
+                <span>tmux Session Recovery</span>
+              </div>
+              <div class="catalog-footer">
+                <div class="clone-box clone-box-sm">
+                  <code>git clone https://github.com/perkelelabs/open</code>
+                  <button class="copy-btn" type="button" data-copy="git clone https://github.com/perkelelabs/open" aria-label="Copy open clone command">Copy</button>
+                </div>
+                <a class="link-primary" href="https://github.com/perkelelabs/open" target="_blank" rel="noopener noreferrer">Repo -&gt;</a>
+              </div>
+            </article>
+
+            <!-- 24: SUDO-FINGER -->
+            <article id="project-sudo-finger" class="catalog-card" data-repo="sudo-finger" data-category="cli">
+              <div class="catalog-card-top">
+                <span class="tag tag-amber">24 // FEDORA PAM FIX</span>
+                <span class="tag tag-outline">Bash + PAM</span>
+                <span class="repo-meta-live" data-repo-meta="sudo-finger"></span>
+              </div>
+              <div class="catalog-title-row">
+                <h4>sudo-finger</h4>
+                <span class="catalog-tagline">Immediate ok confirmation after sudo fingerprint auth.</span>
+              </div>
+              <p class="catalog-desc">
+                Idempotent one-command setup for Fedora Linux that prints <code>ok</code> to the terminal the moment <code>pam_fprintd</code> accepts your fingerprint, eliminating guesswork during silent or long-running <code>sudo</code> commands.
+              </p>
+              <div class="catalog-chips">
+                <span>Fedora PAM</span>
+                <span>pam_fprintd</span>
+                <span>Idempotent Setup</span>
+              </div>
+              <div class="catalog-footer">
+                <div class="clone-box clone-box-sm">
+                  <code>git clone https://github.com/perkelelabs/sudo-finger</code>
+                  <button class="copy-btn" type="button" data-copy="git clone https://github.com/perkelelabs/sudo-finger" aria-label="Copy sudo-finger clone command">Copy</button>
+                </div>
+                <a class="link-primary" href="https://github.com/perkelelabs/sudo-finger" target="_blank" rel="noopener noreferrer">Repo -&gt;</a>
+              </div>
+            </article>
+
+            <!-- 25: PODMAN-DOCKERER -->
+            <article id="project-podman-dockerer" class="catalog-card" data-repo="podman-dockerer" data-category="cli">
+              <div class="catalog-card-top">
+                <span class="tag tag-cyan">25 // CONTAINER TOOLING</span>
                 <span class="tag tag-outline">Bash + Podman</span>
                 <span class="repo-meta-live" data-repo-meta="podman-dockerer"></span>
               </div>
@@ -776,10 +1303,38 @@
               </div>
             </article>
 
-            <!-- 11: SMARTERDNS -->
-            <article id="project-smarterdns" class="catalog-card" data-repo="smarterdns">
+            <!-- 26: KLAUDE-SUOMI -->
+            <article id="project-klaude-suomi" class="catalog-card" data-repo="klaude-suomi" data-category="cli">
               <div class="catalog-card-top">
-                <span class="tag tag-amber">11 // DNS MULTIPLEXER // PLAN</span>
+                <span class="tag tag-emerald">26 // AGENT SPINNER</span>
+                <span class="tag tag-outline">Shell</span>
+                <span class="repo-meta-live" data-repo-meta="klaude-suomi"></span>
+              </div>
+              <div class="catalog-title-row">
+                <h4>klaude-suomi</h4>
+                <span class="catalog-tagline">Give Claude Code a Finnish state of mind.</span>
+              </div>
+              <p class="catalog-desc">
+                Replaces Claude Code's loading spinner verbs with Finnish phrases, Lohja dialect, or Savonian sayings from 1929 (<em>"Suattaahan tuota tulla..."</em>) while keeping your responses and interface language untouched.
+              </p>
+              <div class="catalog-chips">
+                <span>Suomi + Savo + Lohja</span>
+                <span>Claude Code</span>
+                <span>One-Command Install</span>
+              </div>
+              <div class="catalog-footer">
+                <div class="clone-box clone-box-sm">
+                  <code>git clone https://github.com/perkelelabs/klaude-suomi</code>
+                  <button class="copy-btn" type="button" data-copy="git clone https://github.com/perkelelabs/klaude-suomi" aria-label="Copy klaude-suomi clone command">Copy</button>
+                </div>
+                <a class="link-primary" href="https://github.com/perkelelabs/klaude-suomi" target="_blank" rel="noopener noreferrer">Repo -&gt;</a>
+              </div>
+            </article>
+
+            <!-- 27: SMARTERDNS -->
+            <article id="project-smarterdns" class="catalog-card" data-repo="smarterdns" data-category="network">
+              <div class="catalog-card-top">
+                <span class="tag tag-amber">27 // DNS MULTIPLEXER // PLAN</span>
                 <span class="tag tag-outline">Rust · RFC</span>
                 <span class="repo-meta-live" data-repo-meta="smarterdns"></span>
               </div>
@@ -939,6 +1494,8 @@
               <span class="tech-chip">NetworkManager &amp; D-Bus</span>
               <span class="tech-chip">tuned-ppd &amp; uclamp</span>
               <span class="tech-chip">Intel / AMD RAPL</span>
+              <span class="tech-chip">HID / evdev</span>
+              <span class="tech-chip">GNOME Extensions</span>
               <span class="tech-chip">gitoxide</span>
               <span class="tech-chip">Rootless Podman</span>
             </div>
@@ -976,19 +1533,15 @@
         <a href="https://github.com/perkelelabs/fling" target="_blank" rel="noopener noreferrer">fling</a>
         <a href="https://github.com/perkelelabs/agent-status" target="_blank" rel="noopener noreferrer">agent-status</a>
         <a href="https://github.com/perkelelabs/ledge" target="_blank" rel="noopener noreferrer">ledge</a>
-        <a href="https://github.com/perkelelabs/agentleman" target="_blank" rel="noopener noreferrer">agentleman</a>
-        <a href="https://github.com/perkelelabs/strudel" target="_blank" rel="noopener noreferrer">strudel</a>
-        <a href="https://github.com/perkelelabs/podium" target="_blank" rel="noopener noreferrer">podium</a>
-        <a href="https://github.com/perkelelabs/bestlinkd" target="_blank" rel="noopener noreferrer">bestlinkd</a>
-        <a href="https://github.com/perkelelabs/blinkpad" target="_blank" rel="noopener noreferrer">blinkpad</a>
-        <a href="https://github.com/perkelelabs/podman-dockerer" target="_blank" rel="noopener noreferrer">podman-dockerer</a>
-        <a href="https://github.com/perkelelabs/smarterdns" target="_blank" rel="noopener noreferrer">smarterdns</a>
+        <a href="https://github.com/perkelelabs/urlsesam" target="_blank" rel="noopener noreferrer">urlsesam</a>
+        <a href="https://github.com/perkelelabs/senselscope" target="_blank" rel="noopener noreferrer">senselscope</a>
+        <a href="#catalog">Catalog (21)</a>
         <a href="https://github.com/perkelelabs" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
       <div class="footer-copy">MIT License // Made in Finland</div>
     </div>
   </footer>
 
-  <script src="js/main.js?v=3" defer></script>
+  <script src="js/main.js?v=4" defer></script>
 </body>
 </html>

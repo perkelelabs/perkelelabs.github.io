@@ -936,6 +936,10 @@ kbd {
   background: #0D0F14;
 }
 
+.sim-controls-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
 .sim-tab {
   font-family: var(--font-mono);
   font-size: 11.5px;
@@ -1444,7 +1448,49 @@ kbd {
   line-height: 1.45;
 }
 
-/* Systems & Workstation Catalog (05 - 11) */
+/* URLSesam Visual */
+.urlsesam-stage {
+  padding: 22px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background:
+    radial-gradient(circle at 50% 25%, rgba(37, 164, 232, 0.14), transparent 62%),
+    #080A0E;
+  min-height: 360px;
+}
+
+.urlsesam-shot {
+  width: 100%;
+  max-width: 440px;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 22px 54px rgba(0, 0, 0, 0.65);
+}
+
+.urlsesam-stage[data-view="picker"] .urlsesam-shot {
+  max-width: 340px;
+}
+
+/* senselscope Visual */
+.senselscope-stage {
+  padding: 18px;
+  background: #080A0E;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.senselscope-diagram {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+/* Systems & Workstation Catalog (07 - 27) */
 .catalog-wrap {
   margin-top: 56px;
   padding-top: 48px;
@@ -1482,6 +1528,39 @@ kbd {
   line-height: 1.55;
 }
 
+.catalog-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.filter-btn {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 8px 13px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line-dark-strong);
+  background: var(--panel);
+  color: var(--white-dim);
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.filter-btn:hover {
+  color: var(--white);
+  border-color: rgba(255, 255, 255, 0.28);
+}
+
+.filter-btn.is-active {
+  background: rgba(232, 56, 40, 0.16);
+  border-color: var(--flame);
+  color: var(--white);
+}
+
 .catalog-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1498,6 +1577,10 @@ kbd {
   gap: 14px;
   min-width: 0;
   transition: border-color 0.2s ease, transform 0.15s ease;
+}
+
+.catalog-card[hidden] {
+  display: none;
 }
 
 .catalog-card:hover {
@@ -1988,6 +2071,10 @@ kbd {
 
   .sim-controls {
     grid-template-columns: repeat(3, 1fr);
+  }
+
+  .sim-controls-2 {
+    grid-template-columns: repeat(2, 1fr);
   }
 
   .sim-tab {

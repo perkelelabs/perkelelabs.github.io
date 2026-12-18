@@ -340,7 +340,94 @@
   }
 
   /* ------------------------------------------------------------------------
-     4. Copy-to-Clipboard Buttons
+     4. Interactive URLSesam Rules & Quick Picker Preview
+     ------------------------------------------------------------------------ */
+  const URLSESAM_VIEWS = {
+    rules: {
+      src: "assets/urlsesam-rules.png",
+      width: 780,
+      height: 700,
+      alt: "URLSesam native GTK4 Rules GUI showing routing rules and live URL tester",
+    },
+    picker: {
+      src: "assets/urlsesam-picker.png",
+      width: 460,
+      height: 520,
+      alt: "URLSesam Quick Picker showing browser profile choices with 1-9 hotkeys",
+    },
+  };
+
+  function initUrlsesamSwitcher() {
+    const stage = document.getElementById("urlsesam-stage");
+    const img = document.getElementById("urlsesam-shot");
+    if (!stage || !img) return;
+
+    const tabs = document.querySelectorAll("[data-urlsesam-tab]");
+
+    function selectView(key) {
+      const view = URLSESAM_VIEWS[key];
+      if (!view) return;
+
+      stage.setAttribute("data-view", key);
+      img.src = view.src;
+      img.width = view.width;
+      img.height = view.height;
+      img.alt = view.alt;
+
+      tabs.forEach((tab) => {
+        const active = tab.getAttribute("data-urlsesam-tab") === key;
+        tab.classList.toggle("is-active", active);
+        tab.setAttribute("aria-selected", active ? "true" : "false");
+      });
+    }
+
+    tabs.forEach((tab, idx) => {
+      tab.addEventListener("click", () => {
+        selectView(tab.getAttribute("data-urlsesam-tab"));
+      });
+      tab.addEventListener("keydown", (e) => {
+        if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+        e.preventDefault();
+        const nextIdx = (idx + (e.key === "ArrowRight" ? 1 : -1) + tabs.length) % tabs.length;
+        tabs[nextIdx].focus();
+        selectView(tabs[nextIdx].getAttribute("data-urlsesam-tab"));
+      });
+    });
+  }
+
+  /* ------------------------------------------------------------------------
+     5. Catalog Category Filter
+     ------------------------------------------------------------------------ */
+  function initCatalogFilter() {
+    const buttons = document.querySelectorAll("[data-catalog-filter]");
+    const cards = document.querySelectorAll(".catalog-card[data-category]");
+    const ctaCard = document.querySelector(".catalog-card-cta");
+    if (buttons.length === 0 || cards.length === 0) return;
+
+    function applyFilter(filter) {
+      cards.forEach((card) => {
+        const match = filter === "all" || card.getAttribute("data-category") === filter;
+        card.hidden = !match;
+      });
+      if (ctaCard) {
+        ctaCard.hidden = filter !== "all";
+      }
+      buttons.forEach((btn) => {
+        const active = btn.getAttribute("data-catalog-filter") === filter;
+        btn.classList.toggle("is-active", active);
+        btn.setAttribute("aria-pressed", active ? "true" : "false");
+      });
+    }
+
+    buttons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        applyFilter(btn.getAttribute("data-catalog-filter"));
+      });
+    });
+  }
+
+  /* ------------------------------------------------------------------------
+     6. Copy-to-Clipboard Buttons
      ------------------------------------------------------------------------ */
   function initCopyButtons() {
     const buttons = document.querySelectorAll("[data-copy]");
@@ -388,21 +475,37 @@
   }
 
   /* ------------------------------------------------------------------------
-     4. Progressive GitHub Org Metadata Sync (graceful, cached, public-only)
+     7. Progressive GitHub Org Metadata Sync (graceful, cached, public-only)
      ------------------------------------------------------------------------ */
-  const CACHE_KEY = "prklbs_gh_repos_v3";
+  const CACHE_KEY = "prklbs_gh_repos_v4";
   const CACHE_TTL_MS = 10 * 60 * 1000;
   const FEATURED = new Set([
     "lapmode",
     "fling",
     "agent-status",
     "ledge",
+    "urlsesam",
+    "senselscope",
     "agentleman",
     "strudel",
+    "linktuner",
     "podium",
+    "petlauncher",
+    "harava",
     "bestlinkd",
+    "gnome-freeze-watch",
+    "firefox-watchdoge",
     "blinkpad",
+    "rektangel",
+    "leike",
+    "win-app-switcher",
+    "tiivis",
+    "gnome-focus-please",
+    "pingo",
+    "open",
+    "sudo-finger",
     "podman-dockerer",
+    "klaude-suomi",
     "smarterdns",
   ]);
   const SITE_REPOS = new Set(["perkelelabs.com", "perkelelabs.github.io", ".github"]);
@@ -498,7 +601,7 @@
     }
 
     try {
-      const resp = await fetch("https://api.github.com/orgs/perkelelabs/repos?type=public&sort=pushed&per_page=30", {
+      const resp = await fetch("https://api.github.com/orgs/perkelelabs/repos?type=public&sort=pushed&per_page=100", {
         headers: { Accept: "application/vnd.github+json" },
       });
       if (!resp.ok) return;
@@ -520,6 +623,8 @@
     initLapmodeSimulator();
     initAgentSwitcher();
     initLedgePreview();
+    initUrlsesamSwitcher();
+    initCatalogFilter();
     initCopyButtons();
     syncGitHubRepos();
   });
