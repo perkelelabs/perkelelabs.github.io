@@ -2,6 +2,96 @@
   "use strict";
 
   /* ------------------------------------------------------------------------
+     0. Interactive pytty Shared-Core Platform Switcher
+     ------------------------------------------------------------------------ */
+  const PYTTY_PLATFORMS = {
+    macos: {
+      badge: "MACOS APPKIT",
+      badgeClass: "visual-badge",
+      sub: "Swift 6 + AppKit via pytty-ffi C ABI · CoreText · Metal",
+      label: "NATIVE FRONTEND // MACOS",
+      stat: "AppKit · CoreText · Metal",
+      pills: ["Swift 6 + AppKit", "pytty-ffi C ABI", "Quake Hotkey Visor", "Universal .dmg"],
+      cli: "pytty import iterm2 && pytty status",
+    },
+    linux: {
+      badge: "LINUX GTK4",
+      badgeClass: "visual-badge badge-cyan",
+      sub: "Rust + GTK4 + libadwaita · FreeType · Vulkan / GL",
+      label: "NATIVE FRONTEND // LINUX",
+      stat: "GTK4 · libadwaita · Wayland",
+      pills: ["GTK4 + libadwaita", "GNOME Visor Extension", "Flatpak + RPM + DEB", "DMA-BUF Offload"],
+      cli: "flatpak run com.perkelelabs.PyTTY status",
+    },
+    windows: {
+      badge: "WINDOWS WIN32",
+      badgeClass: "visual-badge badge-amber",
+      sub: "Rust + windows-rs · DirectWrite · Direct3D 12 · ConPTY",
+      label: "NATIVE FRONTEND // WINDOWS",
+      stat: "Win32 · DirectWrite · DX12",
+      pills: ["Rust + windows-rs", "Sideloaded ConPTY", "Quake Window", "pytty-setup Installer"],
+      cli: "pytty import windows-terminal && pytty status",
+    },
+  };
+
+  function initPyttySwitcher() {
+    const stage = document.getElementById("pytty-stage");
+    if (!stage) return;
+
+    const tabs = document.querySelectorAll("[data-pytty-os]");
+    const badgeEl = document.getElementById("pytty-os-badge");
+    const subEl = document.getElementById("pytty-os-sub");
+    const labelEl = document.getElementById("pytty-native-label");
+    const statEl = document.getElementById("pytty-native-stat");
+    const pillsEl = document.getElementById("pytty-native-pills");
+    const cliEl = document.getElementById("pytty-cli-cmd");
+
+    function applyPlatform(key) {
+      const info = PYTTY_PLATFORMS[key];
+      if (!info) return;
+
+      stage.setAttribute("data-os", key);
+      if (badgeEl) {
+        badgeEl.textContent = info.badge;
+        badgeEl.className = info.badgeClass;
+      }
+      if (subEl) subEl.textContent = info.sub;
+      if (labelEl) labelEl.textContent = info.label;
+      if (statEl) statEl.textContent = info.stat;
+      if (cliEl) cliEl.textContent = info.cli;
+
+      if (pillsEl) {
+        pillsEl.textContent = "";
+        info.pills.forEach((label) => {
+          const pill = document.createElement("span");
+          pill.className = "pytty-pill";
+          pill.textContent = label;
+          pillsEl.appendChild(pill);
+        });
+      }
+
+      tabs.forEach((tab) => {
+        const active = tab.getAttribute("data-pytty-os") === key;
+        tab.classList.toggle("is-active", active);
+        tab.setAttribute("aria-selected", active ? "true" : "false");
+      });
+    }
+
+    tabs.forEach((tab, idx) => {
+      tab.addEventListener("click", () => {
+        applyPlatform(tab.getAttribute("data-pytty-os"));
+      });
+      tab.addEventListener("keydown", (e) => {
+        if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+        e.preventDefault();
+        const nextIdx = (idx + (e.key === "ArrowRight" ? 1 : -1) + tabs.length) % tabs.length;
+        tabs[nextIdx].focus();
+        applyPlatform(tabs[nextIdx].getAttribute("data-pytty-os"));
+      });
+    });
+  }
+
+  /* ------------------------------------------------------------------------
      1. Interactive lapmode Focus-Follows-Power CPU Visualizer
      ------------------------------------------------------------------------ */
   const LAPMODE_SCENES = {
@@ -477,9 +567,10 @@
   /* ------------------------------------------------------------------------
      7. Progressive GitHub Org Metadata Sync (graceful, cached, public-only)
      ------------------------------------------------------------------------ */
-  const CACHE_KEY = "prklbs_gh_repos_v4";
+  const CACHE_KEY = "prklbs_gh_repos_v5";
   const CACHE_TTL_MS = 10 * 60 * 1000;
   const FEATURED = new Set([
+    "pytty",
     "lapmode",
     "fling",
     "agent-status",
@@ -502,6 +593,7 @@
     "tiivis",
     "gnome-focus-please",
     "pingo",
+    "speed",
     "open",
     "sudo-finger",
     "podman-dockerer",
@@ -620,6 +712,7 @@
   }
 
   document.addEventListener("DOMContentLoaded", () => {
+    initPyttySwitcher();
     initLapmodeSimulator();
     initAgentSwitcher();
     initLedgePreview();

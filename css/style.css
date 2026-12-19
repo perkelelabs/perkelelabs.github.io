@@ -487,6 +487,8 @@ kbd {
 .dossier-jumps {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  background: var(--line-dark);
 }
 
 .dossier-jumps a {
@@ -494,37 +496,46 @@ kbd {
   flex-direction: column;
   gap: 3px;
   padding: 12px 14px;
-  border-right: 1px solid var(--line-dark);
-  border-bottom: 1px solid var(--line-dark);
+  background: var(--charcoal);
   transition: background-color 0.15s ease;
 }
 
-.dossier-jumps a:nth-child(2n) {
-  border-right: none;
+.dossier-jumps a:hover {
+  background: #1A1D25;
+}
+
+.dossier-jumps a.jump-featured {
+  grid-column: 1 / -1;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+  background: #191316;
+}
+
+.dossier-jumps a.jump-featured:hover {
+  background: #23171B;
+}
+
+.jump-featured-icon {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+}
+
+.jump-featured-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
 }
 
 .dossier-jumps a.jump-wide {
   grid-column: 1 / -1;
-  border-right: none;
-  border-top: 1px solid var(--line-dark);
-  border-bottom: none;
-  background: rgba(232, 56, 40, 0.05);
+  background: #161317;
 }
 
 .dossier-jumps a.jump-wide:hover {
-  background: rgba(232, 56, 40, 0.11);
-}
-
-.dossier-jumps a:nth-last-child(-n+2):not(.jump-wide) {
-  border-bottom: none;
-}
-
-.dossier-jumps a:has(~ .jump-wide) {
-  border-bottom: 1px solid var(--line-dark);
-}
-
-.dossier-jumps a:hover {
-  background: rgba(255, 255, 255, 0.045);
+  background: #21161A;
 }
 
 .jump-id {
@@ -966,6 +977,161 @@ kbd {
   color: var(--white);
   background: rgba(232, 56, 40, 0.15);
   box-shadow: inset 0 -2px 0 var(--flame-bright);
+}
+
+/* pytty Shared-Core Interactive Preview */
+.pytty-stage {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(232, 56, 40, 0.14), transparent 58%),
+    #080A0E;
+}
+
+.pytty-identity {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 14px;
+  background: #101420;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-md);
+}
+
+.pytty-logo {
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+}
+
+.pytty-id-text {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.pytty-id-text strong {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  color: var(--white);
+}
+
+.pytty-id-text span {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--white-dim);
+  line-height: 1.4;
+}
+
+.pytty-layer {
+  border-radius: var(--radius-md);
+  padding: 13px 14px;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.pytty-layer-native {
+  background: #1A1114;
+  border: 1.5px solid rgba(232, 56, 40, 0.72);
+}
+
+.pytty-layer-native .pytty-layer-label {
+  color: #FF7868;
+}
+
+.pytty-layer-native .pytty-layer-stat {
+  color: #FFC6BE;
+}
+
+.pytty-stage[data-os="linux"] .pytty-layer-native {
+  background: #0E1721;
+  border-color: rgba(37, 164, 232, 0.72);
+}
+
+.pytty-stage[data-os="linux"] .pytty-layer-native .pytty-layer-label {
+  color: var(--cyan-bright);
+}
+
+.pytty-stage[data-os="linux"] .pytty-layer-native .pytty-layer-stat {
+  color: #BEE6FF;
+}
+
+.pytty-stage[data-os="windows"] .pytty-layer-native {
+  background: #1C150C;
+  border-color: rgba(255, 159, 28, 0.72);
+}
+
+.pytty-stage[data-os="windows"] .pytty-layer-native .pytty-layer-label {
+  color: var(--amber);
+}
+
+.pytty-stage[data-os="windows"] .pytty-layer-native .pytty-layer-stat {
+  color: #FDE68A;
+}
+
+.pytty-layer-core {
+  background: #0D161A;
+  border: 1.5px solid rgba(16, 217, 148, 0.62);
+}
+
+.pytty-layer-core .pytty-layer-label {
+  color: var(--emerald-bright);
+}
+
+.pytty-layer-core .pytty-layer-stat {
+  color: #A7F3D0;
+}
+
+.pytty-layer-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 10px;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  margin-bottom: 8px;
+}
+
+.pytty-layer-label {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.pytty-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.pytty-pill {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  padding: 3px 8px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid var(--line-dark-strong);
+  color: var(--white);
+}
+
+.pytty-cli-bar {
+  background: #06070A;
+  border: 1px solid var(--line-dark);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--white-dim);
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.pytty-cli-prompt {
+  color: var(--emerald-bright);
+  font-weight: 700;
 }
 
 /* lapmode CPU Die Diagram */
@@ -1589,6 +1755,7 @@ kbd {
 }
 
 .catalog-card-cta {
+  grid-column: 1 / -1;
   background: linear-gradient(155deg, rgba(232, 56, 40, 0.10) 0%, var(--panel) 55%);
   border-color: rgba(232, 56, 40, 0.32);
   border-top: 3px solid var(--flame);
@@ -2082,7 +2249,8 @@ kbd {
     padding: 10px 6px;
   }
 
-  .cpu-die {
+  .cpu-die,
+  .pytty-stage {
     padding: 14px;
   }
 
@@ -2105,15 +2273,6 @@ kbd {
 
   .dossier-jumps {
     grid-template-columns: 1fr;
-  }
-
-  .dossier-jumps a {
-    border-right: none;
-    border-bottom: 1px solid var(--line-dark);
-  }
-
-  .dossier-jumps a:last-child {
-    border-bottom: none;
   }
 }
 

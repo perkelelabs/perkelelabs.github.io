@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Perkele Labs // Sharp Systems Tools for Linux &amp; Coding Agents</title>
-  <meta name="description" content="Perkele Labs builds 27 open-source native utilities for desktop Linux, Wayland, KVM, and coding agents: lapmode, fling, agent-status, ledge, urlsesam, senselscope, linktuner, harava, petlauncher, agentleman, strudel, podium, bestlinkd, and more. Zero bloat, zero telemetry, MIT open source.">
+  <meta name="description" content="Perkele Labs builds 29 open-source native utilities for desktop Linux, Wayland, macOS, Windows, KVM, and coding agents: pytty, lapmode, fling, agent-status, ledge, urlsesam, senselscope, speed, linktuner, harava, petlauncher, agentleman, strudel, podium, bestlinkd, and more. Zero bloat, zero telemetry, MIT &amp; GPLv2 open source.">
   <meta name="theme-color" content="#0A0B0E">
   <link rel="canonical" href="https://perkelelabs.com/">
 
@@ -13,13 +13,13 @@
   <meta property="og:url" content="https://perkelelabs.com/">
   <meta property="og:site_name" content="Perkele Labs">
   <meta property="og:title" content="Perkele Labs // Sharp Systems Tools for Linux &amp; Coding Agents">
-  <meta property="og:description" content="27 minimal, native utilities for desktop Linux, Wayland, KVM, and coding agents: lapmode, fling, agent-status, ledge, urlsesam, senselscope, linktuner, harava, petlauncher, and more at github.com/perkelelabs.">
+  <meta property="og:description" content="29 minimal, native utilities for desktop Linux, Wayland, macOS, Windows, KVM, and coding agents: pytty, lapmode, fling, agent-status, ledge, urlsesam, senselscope, speed, linktuner, harava, petlauncher, and more at github.com/perkelelabs. MIT &amp; GPLv2 open source.">
   <meta property="og:image" content="https://perkelelabs.com/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Perkele Labs // Sharp Systems Tools for Linux &amp; Coding Agents">
-  <meta name="twitter:description" content="27 minimal, native utilities for desktop Linux, Wayland, KVM, and coding agents: lapmode, fling, agent-status, ledge, urlsesam, senselscope, linktuner, harava, petlauncher, and more.">
+  <meta name="twitter:description" content="29 minimal, native utilities for desktop Linux, Wayland, macOS, Windows, KVM, and coding agents: pytty, lapmode, fling, agent-status, ledge, urlsesam, senselscope, speed, linktuner, harava, petlauncher, and more. MIT &amp; GPLv2 open source.">
   <meta name="twitter:image" content="https://perkelelabs.com/assets/og-image.png">
 
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="css/style.css?v=4">
+  <link rel="stylesheet" href="css/style.css?v=5">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -112,53 +112,61 @@
               </div>
               <div class="dossier-row">
                 <dt>PRIMARY STACK</dt>
-                <dd>Rust / libc / GTK4 / Wayland</dd>
+                <dd>Rust / GTK4 / AppKit / Win32</dd>
               </div>
               <div class="dossier-row">
                 <dt>PUBLIC REPOS</dt>
-                <dd id="org-repo-count">27</dd>
+                <dd id="org-repo-count">29</dd>
               </div>
               <div class="dossier-row">
                 <dt>LICENSE</dt>
-                <dd>MIT Open Source</dd>
+                <dd>MIT &amp; GPLv2</dd>
               </div>
             </dl>
 
             <div class="dossier-jumps">
+              <a class="jump-featured" href="#project-pytty">
+                <img class="jump-featured-icon" src="assets/pytty-logo.svg" alt="" width="32" height="32">
+                <div class="jump-featured-text">
+                  <span class="jump-id">01</span>
+                  <span class="jump-name">pytty</span>
+                  <span class="jump-tag">Cross-Platform Terminal (macOS · Linux · Windows)</span>
+                </div>
+              </a>
               <a href="#project-lapmode">
-                <span class="jump-id">01</span>
+                <span class="jump-id">02</span>
                 <span class="jump-name">lapmode</span>
                 <span class="jump-tag">CPU Steering</span>
               </a>
               <a href="#project-fling">
-                <span class="jump-id">02</span>
+                <span class="jump-id">03</span>
                 <span class="jump-name">fling</span>
                 <span class="jump-tag">Share Sheet</span>
               </a>
               <a href="#project-agent-status">
-                <span class="jump-id">03</span>
+                <span class="jump-id">04</span>
                 <span class="jump-name">agent-status</span>
                 <span class="jump-tag">Agent CLI</span>
               </a>
               <a href="#project-ledge">
-                <span class="jump-id">04</span>
+                <span class="jump-id">05</span>
                 <span class="jump-name">ledge</span>
                 <span class="jump-tag">Drop Shelf</span>
               </a>
               <a href="#project-urlsesam">
-                <span class="jump-id">05</span>
+                <span class="jump-id">06</span>
                 <span class="jump-name">urlsesam</span>
                 <span class="jump-tag">URL Router</span>
               </a>
               <a href="#project-senselscope">
-                <span class="jump-id">06</span>
+                <span class="jump-id">07</span>
                 <span class="jump-name">senselscope</span>
                 <span class="jump-tag">Haptic Scope</span>
               </a>
               <a class="jump-wide" href="#catalog">
-                <span class="jump-id">07 - 27</span>
-                <span class="jump-name">+21 Systems, Desktop &amp; CLI Tools -&gt;</span>
-                <span class="jump-tag">agentleman · strudel · linktuner · harava · petlauncher · podium · bestlinkd · +14 more</span>
+                <span class="jump-id">08 - 29</span>
+                <span class="jump-name">+22 Systems, Desktop &amp; CLI Tools -&gt;</span>
+                <span class="jump-tag">agentleman · strudel · linktuner · harava · petlauncher · podium · speed · +15 more</span>
               </a>
             </div>
           </aside>
@@ -209,11 +217,133 @@
           </p>
         </div>
 
-        <!-- PROJECT 01: LAPMODE -->
-        <article id="project-lapmode" class="project-showcase" data-repo="lapmode">
+        <!-- PROJECT 01: PYTTY -->
+        <article id="project-pytty" class="project-showcase" data-repo="pytty">
           <div class="project-info">
             <div class="project-meta-row">
-              <span class="tag tag-red">01 // POWER &amp; CPU STEERING</span>
+              <span class="tag tag-red">01 // CROSS-PLATFORM TERMINAL</span>
+              <span class="tag tag-outline">Rust + Native UI</span>
+              <span class="tag tag-outline">GPL-2.0-or-later</span>
+              <span class="repo-meta-live" data-repo-meta="pytty"></span>
+            </div>
+
+            <div class="project-title-row">
+              <h3>pytty</h3>
+              <span class="project-tagline">iTerm2's essentials, one shared Rust core, native frontends.</span>
+            </div>
+
+            <p class="project-desc">
+              PyTTY ("Pyjama TTY", and Finnish for wooden bucket) is a cross-platform terminal emulator for macOS, Linux, and Windows. One shared Rust core handles terminal emulation (<code>libghostty-vt</code>), PTYs, hot-reloaded TOML config, search, and shell integration, while each platform gets a fully native frontend and GPU text renderer.
+            </p>
+
+            <div class="metrics-grid">
+              <div class="metric-box">
+                <div class="metric-val">3 OSes</div>
+                <div class="metric-lbl">NATIVE FRONTENDS</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-val">1 TOML</div>
+                <div class="metric-lbl">HOT-RELOADED CONFIG</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-val accent-emerald">0 AI</div>
+                <div class="metric-lbl">NO AI FEATURES</div>
+              </div>
+            </div>
+
+            <ul class="feature-list">
+              <li><strong>Native UI + platform font rasterizer:</strong> Swift 6 + AppKit on macOS, GTK4 + libadwaita on Linux, Win32 (<code>windows-rs</code>) on Windows, sharing one GPU text pipeline.</li>
+              <li><strong>iTerm2 essentials &amp; direct import:</strong> tabs, splits, Quake hotkey visor, auto-switching profiles, shell integration (zsh, bash, fish, nushell, PowerShell), inline images, tmux <code>-CC</code>, plus <code>pytty import iterm2</code> and <code>pytty import windows-terminal</code>.</li>
+              <li><strong>Bounded memory &amp; scriptable CLI:</strong> strict scrollback memory budget, socket IPC scripting, and zero AI features.</li>
+            </ul>
+
+            <div class="project-footer">
+              <div class="clone-box">
+                <code>git clone https://github.com/perkelelabs/pytty</code>
+                <button class="copy-btn" type="button" data-copy="git clone https://github.com/perkelelabs/pytty" aria-label="Copy pytty clone command">Copy</button>
+              </div>
+              <div class="project-links">
+                <a class="link-primary" href="https://github.com/perkelelabs/pytty" target="_blank" rel="noopener noreferrer">Repository -&gt;</a>
+                <a class="link-secondary" href="https://github.com/perkelelabs/pytty/blob/main/docs/user-guide.md" target="_blank" rel="noopener noreferrer">User Guide</a>
+                <a class="link-secondary" href="https://github.com/perkelelabs/pytty/blob/main/docs/architecture.md" target="_blank" rel="noopener noreferrer">Architecture</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive PyTTY Shared-Core Architecture Preview -->
+          <div class="project-visual">
+            <div class="visual-frame">
+              <div class="visual-bar">
+                <span class="visual-title">SHARED RUST CORE // INTERACTIVE</span>
+                <span class="visual-badge" id="pytty-os-badge">MACOS APPKIT</span>
+              </div>
+
+              <div class="sim-controls" role="tablist" aria-label="Select PyTTY target platform">
+                <button class="sim-tab is-active" type="button" role="tab" aria-selected="true" data-pytty-os="macos">macOS</button>
+                <button class="sim-tab" type="button" role="tab" aria-selected="false" data-pytty-os="linux">Linux</button>
+                <button class="sim-tab" type="button" role="tab" aria-selected="false" data-pytty-os="windows">Windows</button>
+              </div>
+
+              <div class="pytty-stage" id="pytty-stage" data-os="macos">
+                <div class="pytty-identity">
+                  <img class="pytty-logo" src="assets/pytty-logo.svg" alt="PyTTY logo: striped pyjama terminal with wooden sauna bucket and nightcap" width="52" height="52">
+                  <div class="pytty-id-text">
+                    <strong>PyTTY ("Pyjama TTY")</strong>
+                    <span id="pytty-os-sub">Swift 6 + AppKit via pytty-ffi C ABI · CoreText · Metal</span>
+                  </div>
+                </div>
+
+                <div class="pytty-layer pytty-layer-native">
+                  <div class="pytty-layer-head">
+                    <span class="pytty-layer-label" id="pytty-native-label">NATIVE FRONTEND // MACOS</span>
+                    <span class="pytty-layer-stat" id="pytty-native-stat">AppKit · CoreText · Metal</span>
+                  </div>
+                  <div class="pytty-pills" id="pytty-native-pills">
+                    <span class="pytty-pill">Swift 6 + AppKit</span>
+                    <span class="pytty-pill">pytty-ffi C ABI</span>
+                    <span class="pytty-pill">Quake Hotkey Visor</span>
+                    <span class="pytty-pill">Universal .dmg</span>
+                  </div>
+                </div>
+
+                <div class="affinity-wall">
+                  <span>PYTTY-FRAME // CORE &lt;-&gt; RENDERER CONTRACT</span>
+                </div>
+
+                <div class="pytty-layer pytty-layer-core">
+                  <div class="pytty-layer-head">
+                    <span class="pytty-layer-label">SHARED RUST CORE</span>
+                    <span class="pytty-layer-stat">libghostty-vt · wgpu · Zero Async</span>
+                  </div>
+                  <div class="pytty-pills">
+                    <span class="pytty-pill">PTY + Sessions</span>
+                    <span class="pytty-pill">Single TOML Config</span>
+                    <span class="pytty-pill">Shell Integration</span>
+                    <span class="pytty-pill">tmux -CC</span>
+                    <span class="pytty-pill">Bounded Scrollback</span>
+                    <span class="pytty-pill">No AI</span>
+                  </div>
+                </div>
+
+                <div class="pytty-cli-bar">
+                  <span class="pytty-cli-prompt">$</span> <span id="pytty-cli-cmd">pytty import iterm2 &amp;&amp; pytty status</span>
+                </div>
+              </div>
+
+              <div class="fling-caption">
+                <span><kbd>TOML</kbd> Hot-Reload</span>
+                <span><kbd>GPU</kbd> Native Fonts</span>
+                <span><kbd>CLI</kbd> Socket IPC</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 02: LAPMODE -->
+        <article id="project-lapmode" class="project-showcase project-showcase-reverse" data-repo="lapmode">
+          <div class="project-info">
+            <div class="project-meta-row">
+              <span class="tag tag-red">02 // POWER &amp; CPU STEERING</span>
               <span class="tag tag-outline">Rust + libc</span>
               <span class="repo-meta-live" data-repo-meta="lapmode"></span>
             </div>
@@ -315,11 +445,11 @@
           </div>
         </article>
 
-        <!-- PROJECT 02: FLING -->
-        <article id="project-fling" class="project-showcase project-showcase-reverse" data-repo="fling">
+        <!-- PROJECT 03: FLING -->
+        <article id="project-fling" class="project-showcase" data-repo="fling">
           <div class="project-info">
             <div class="project-meta-row">
-              <span class="tag tag-cyan">02 // DESKTOP WORKFLOW</span>
+              <span class="tag tag-cyan">03 // DESKTOP WORKFLOW</span>
               <span class="tag tag-outline">Rust + GTK4 + libadwaita</span>
               <span class="repo-meta-live" data-repo-meta="fling"></span>
             </div>
@@ -384,11 +514,11 @@
           </div>
         </article>
 
-        <!-- PROJECT 03: AGENT-STATUS -->
-        <article id="project-agent-status" class="project-showcase" data-repo="agent-status">
+        <!-- PROJECT 04: AGENT-STATUS -->
+        <article id="project-agent-status" class="project-showcase project-showcase-reverse" data-repo="agent-status">
           <div class="project-info">
             <div class="project-meta-row">
-              <span class="tag tag-emerald">03 // CODING AGENT CLI</span>
+              <span class="tag tag-emerald">04 // CODING AGENT CLI</span>
               <span class="tag tag-outline">Rust + gitoxide</span>
               <span class="repo-meta-live" data-repo-meta="agent-status"></span>
             </div>
@@ -494,11 +624,11 @@
           </div>
         </article>
 
-        <!-- PROJECT 04: LEDGE -->
-        <article id="project-ledge" class="project-showcase project-showcase-reverse" data-repo="ledge">
+        <!-- PROJECT 05: LEDGE -->
+        <article id="project-ledge" class="project-showcase" data-repo="ledge">
           <div class="project-info">
             <div class="project-meta-row">
-              <span class="tag tag-amber">04 // WAYLAND DROP SHELF</span>
+              <span class="tag tag-amber">05 // WAYLAND DROP SHELF</span>
               <span class="tag tag-outline">Rust + GTK4</span>
               <span class="repo-meta-live" data-repo-meta="ledge"></span>
             </div>
@@ -605,11 +735,11 @@
           </div>
         </article>
 
-        <!-- PROJECT 05: URLSESAM -->
-        <article id="project-urlsesam" class="project-showcase" data-repo="urlsesam">
+        <!-- PROJECT 06: URLSESAM -->
+        <article id="project-urlsesam" class="project-showcase project-showcase-reverse" data-repo="urlsesam">
           <div class="project-info">
             <div class="project-meta-row">
-              <span class="tag tag-cyan">05 // LINUX URL ROUTER</span>
+              <span class="tag tag-cyan">06 // LINUX URL ROUTER</span>
               <span class="tag tag-outline">Rust + GTK4 + libadwaita</span>
               <span class="repo-meta-live" data-repo-meta="urlsesam"></span>
             </div>
@@ -681,11 +811,11 @@
           </div>
         </article>
 
-        <!-- PROJECT 06: SENSELSCOPE -->
-        <article id="project-senselscope" class="project-showcase project-showcase-reverse" data-repo="senselscope">
+        <!-- PROJECT 07: SENSELSCOPE -->
+        <article id="project-senselscope" class="project-showcase" data-repo="senselscope">
           <div class="project-info">
             <div class="project-meta-row">
-              <span class="tag tag-red">06 // HAPTIC TOUCHPAD SCOPE</span>
+              <span class="tag tag-red">07 // HAPTIC TOUCHPAD SCOPE</span>
               <span class="tag tag-outline">Rust + libc</span>
               <span class="repo-meta-live" data-repo-meta="senselscope"></span>
             </div>
@@ -750,11 +880,11 @@
           </div>
         </article>
 
-        <!-- SYSTEMS, DESKTOP & CLI CATALOG (PROJECTS 07 - 27) -->
+        <!-- SYSTEMS, DESKTOP & CLI CATALOG (PROJECTS 08 - 29) -->
         <div id="catalog" class="catalog-wrap">
           <div class="catalog-head">
             <div class="catalog-head-meta">
-              <span class="tag tag-outline">07 - 27 // SYSTEMS, DESKTOP &amp; CLI CATALOG</span>
+              <span class="tag tag-outline">08 - 29 // SYSTEMS, DESKTOP &amp; CLI CATALOG</span>
               <h3>More native tools from the lab.</h3>
             </div>
             <p class="catalog-sub">
@@ -763,18 +893,18 @@
           </div>
 
           <div class="catalog-filters" role="group" aria-label="Filter catalog by category">
-            <button class="filter-btn is-active" type="button" data-catalog-filter="all" aria-pressed="true">All (21)</button>
+            <button class="filter-btn is-active" type="button" data-catalog-filter="all" aria-pressed="true">All (22)</button>
             <button class="filter-btn" type="button" data-catalog-filter="desktop" aria-pressed="false">Desktop &amp; GNOME (8)</button>
             <button class="filter-btn" type="button" data-catalog-filter="systems" aria-pressed="false">Systems &amp; Watchdogs (5)</button>
-            <button class="filter-btn" type="button" data-catalog-filter="network" aria-pressed="false">Networking (4)</button>
+            <button class="filter-btn" type="button" data-catalog-filter="network" aria-pressed="false">Networking (5)</button>
             <button class="filter-btn" type="button" data-catalog-filter="cli" aria-pressed="false">CLI &amp; Tooling (4)</button>
           </div>
 
           <div class="catalog-grid">
-            <!-- 07: AGENTLEMAN -->
+            <!-- 08: AGENTLEMAN -->
             <article id="project-agentleman" class="catalog-card" data-repo="agentleman" data-category="systems">
               <div class="catalog-card-top">
-                <span class="tag tag-red">07 // CLOSED-LID GUARD</span>
+                <span class="tag tag-red">08 // CLOSED-LID GUARD</span>
                 <span class="tag tag-outline">Rust + zbus</span>
                 <span class="repo-meta-live" data-repo-meta="agentleman"></span>
               </div>
@@ -799,10 +929,10 @@
               </div>
             </article>
 
-            <!-- 08: STRUDEL -->
+            <!-- 09: STRUDEL -->
             <article id="project-strudel" class="catalog-card" data-repo="strudel" data-category="systems">
               <div class="catalog-card-top">
-                <span class="tag tag-cyan">08 // MACOS KVM MANAGER</span>
+                <span class="tag tag-cyan">09 // MACOS KVM MANAGER</span>
                 <span class="tag tag-outline">Rust + GTK4 + KVM</span>
                 <span class="repo-meta-live" data-repo-meta="strudel"></span>
               </div>
@@ -827,10 +957,10 @@
               </div>
             </article>
 
-            <!-- 09: LINKTUNER -->
+            <!-- 10: LINKTUNER -->
             <article id="project-linktuner" class="catalog-card" data-repo="linktuner" data-category="network">
               <div class="catalog-card-top">
-                <span class="tag tag-emerald">09 // LINK BENCHMARK</span>
+                <span class="tag tag-emerald">10 // LINK BENCHMARK</span>
                 <span class="tag tag-outline">Rust + CLI</span>
                 <span class="repo-meta-live" data-repo-meta="linktuner"></span>
               </div>
@@ -855,10 +985,10 @@
               </div>
             </article>
 
-            <!-- 10: PODIUM -->
+            <!-- 11: PODIUM -->
             <article id="project-podium" class="catalog-card" data-repo="podium" data-category="desktop">
               <div class="catalog-card-top">
-                <span class="tag tag-amber">10 // PROJECTOR SAFE MODE</span>
+                <span class="tag tag-amber">11 // PROJECTOR SAFE MODE</span>
                 <span class="tag tag-outline">Rust + GTK4</span>
                 <span class="repo-meta-live" data-repo-meta="podium"></span>
               </div>
@@ -883,10 +1013,10 @@
               </div>
             </article>
 
-            <!-- 11: PETLAUNCHER -->
+            <!-- 12: PETLAUNCHER -->
             <article id="project-petlauncher" class="catalog-card" data-repo="petlauncher" data-category="desktop">
               <div class="catalog-card-top">
-                <span class="tag tag-cyan">11 // WAYLAND LAUNCHER</span>
+                <span class="tag tag-cyan">12 // WAYLAND LAUNCHER</span>
                 <span class="tag tag-outline">Rust + GTK4 + libadwaita</span>
                 <span class="repo-meta-live" data-repo-meta="petlauncher"></span>
               </div>
@@ -911,10 +1041,10 @@
               </div>
             </article>
 
-            <!-- 12: HARAVA -->
+            <!-- 13: HARAVA -->
             <article id="project-harava" class="catalog-card" data-repo="harava" data-category="desktop">
               <div class="catalog-card-top">
-                <span class="tag tag-amber">12 // DISK CLEANER</span>
+                <span class="tag tag-amber">13 // DISK CLEANER</span>
                 <span class="tag tag-outline">Rust + GNOME</span>
                 <span class="repo-meta-live" data-repo-meta="harava"></span>
               </div>
@@ -939,10 +1069,10 @@
               </div>
             </article>
 
-            <!-- 13: BESTLINKD -->
+            <!-- 14: BESTLINKD -->
             <article id="project-bestlinkd" class="catalog-card" data-repo="bestlinkd" data-category="network">
               <div class="catalog-card-top">
-                <span class="tag tag-emerald">13 // UPLINK STEERING</span>
+                <span class="tag tag-emerald">14 // UPLINK STEERING</span>
                 <span class="tag tag-outline">Rust + libc</span>
                 <span class="repo-meta-live" data-repo-meta="bestlinkd"></span>
               </div>
@@ -967,10 +1097,10 @@
               </div>
             </article>
 
-            <!-- 14: GNOME-FREEZE-WATCH -->
+            <!-- 15: GNOME-FREEZE-WATCH -->
             <article id="project-gnome-freeze-watch" class="catalog-card" data-repo="gnome-freeze-watch" data-category="systems">
               <div class="catalog-card-top">
-                <span class="tag tag-red">14 // COMPOSITOR WATCHDOG</span>
+                <span class="tag tag-red">15 // COMPOSITOR WATCHDOG</span>
                 <span class="tag tag-outline">Rust + std</span>
                 <span class="repo-meta-live" data-repo-meta="gnome-freeze-watch"></span>
               </div>
@@ -995,10 +1125,10 @@
               </div>
             </article>
 
-            <!-- 15: FIREFOX-WATCHDOGE -->
+            <!-- 16: FIREFOX-WATCHDOGE -->
             <article id="project-firefox-watchdoge" class="catalog-card" data-repo="firefox-watchdoge" data-category="systems">
               <div class="catalog-card-top">
-                <span class="tag tag-red">15 // BROWSER WATCHDOG</span>
+                <span class="tag tag-red">16 // BROWSER WATCHDOG</span>
                 <span class="tag tag-outline">Rust + std</span>
                 <span class="repo-meta-live" data-repo-meta="firefox-watchdoge"></span>
               </div>
@@ -1023,10 +1153,10 @@
               </div>
             </article>
 
-            <!-- 16: BLINKPAD -->
+            <!-- 17: BLINKPAD -->
             <article id="project-blinkpad" class="catalog-card" data-repo="blinkpad" data-category="systems">
               <div class="catalog-card-top">
-                <span class="tag tag-red">16 // THINKPAD HARDWARE</span>
+                <span class="tag tag-red">17 // THINKPAD HARDWARE</span>
                 <span class="tag tag-outline">Rust + libc</span>
                 <span class="repo-meta-live" data-repo-meta="blinkpad"></span>
               </div>
@@ -1051,10 +1181,10 @@
               </div>
             </article>
 
-            <!-- 17: REKTANGEL -->
+            <!-- 18: REKTANGEL -->
             <article id="project-rektangel" class="catalog-card" data-repo="rektangel" data-category="desktop">
               <div class="catalog-card-top">
-                <span class="tag tag-cyan">17 // WINDOW TILING</span>
+                <span class="tag tag-cyan">18 // WINDOW TILING</span>
                 <span class="tag tag-outline">TypeScript + GNOME</span>
                 <span class="repo-meta-live" data-repo-meta="rektangel"></span>
               </div>
@@ -1079,10 +1209,10 @@
               </div>
             </article>
 
-            <!-- 18: LEIKE -->
+            <!-- 19: LEIKE -->
             <article id="project-leike" class="catalog-card" data-repo="leike" data-category="desktop">
               <div class="catalog-card-top">
-                <span class="tag tag-cyan">18 // CLIPBOARD HISTORY</span>
+                <span class="tag tag-cyan">19 // CLIPBOARD HISTORY</span>
                 <span class="tag tag-outline">TypeScript + GNOME</span>
                 <span class="repo-meta-live" data-repo-meta="leike"></span>
               </div>
@@ -1107,10 +1237,10 @@
               </div>
             </article>
 
-            <!-- 19: WIN-APP-SWITCHER -->
+            <!-- 20: WIN-APP-SWITCHER -->
             <article id="project-win-app-switcher" class="catalog-card" data-repo="win-app-switcher" data-category="desktop">
               <div class="catalog-card-top">
-                <span class="tag tag-amber">19 // WINDOWS SWITCHER</span>
+                <span class="tag tag-amber">20 // WINDOWS SWITCHER</span>
                 <span class="tag tag-outline">Rust + Win32</span>
                 <span class="repo-meta-live" data-repo-meta="win-app-switcher"></span>
               </div>
@@ -1135,10 +1265,10 @@
               </div>
             </article>
 
-            <!-- 20: TIIVIS -->
+            <!-- 21: TIIVIS -->
             <article id="project-tiivis" class="catalog-card" data-repo="tiivis" data-category="desktop">
               <div class="catalog-card-top">
-                <span class="tag tag-cyan">20 // TOP BAR DENSITY</span>
+                <span class="tag tag-cyan">21 // TOP BAR DENSITY</span>
                 <span class="tag tag-outline">GNOME Shell</span>
                 <span class="repo-meta-live" data-repo-meta="tiivis"></span>
               </div>
@@ -1163,10 +1293,10 @@
               </div>
             </article>
 
-            <!-- 21: GNOME-FOCUS-PLEASE -->
+            <!-- 22: GNOME-FOCUS-PLEASE -->
             <article id="project-gnome-focus-please" class="catalog-card" data-repo="gnome-focus-please" data-category="desktop">
               <div class="catalog-card-top">
-                <span class="tag tag-cyan">21 // WINDOW FOCUS</span>
+                <span class="tag tag-cyan">22 // WINDOW FOCUS</span>
                 <span class="tag tag-outline">JavaScript + GNOME</span>
                 <span class="repo-meta-live" data-repo-meta="gnome-focus-please"></span>
               </div>
@@ -1191,10 +1321,10 @@
               </div>
             </article>
 
-            <!-- 22: PINGO -->
+            <!-- 23: PINGO -->
             <article id="project-pingo" class="catalog-card" data-repo="pingo" data-category="network">
               <div class="catalog-card-top">
-                <span class="tag tag-emerald">22 // ICMP LATENCY BAR</span>
+                <span class="tag tag-emerald">23 // ICMP LATENCY BAR</span>
                 <span class="tag tag-outline">Rust + libc</span>
                 <span class="repo-meta-live" data-repo-meta="pingo"></span>
               </div>
@@ -1219,10 +1349,38 @@
               </div>
             </article>
 
-            <!-- 23: OPEN -->
+            <!-- 24: SPEED -->
+            <article id="project-speed" class="catalog-card" data-repo="speed" data-category="network">
+              <div class="catalog-card-top">
+                <span class="tag tag-emerald">24 // THROUGHPUT &amp; PING</span>
+                <span class="tag tag-outline">Rust + CLI</span>
+                <span class="repo-meta-live" data-repo-meta="speed"></span>
+              </div>
+              <div class="catalog-title-row">
+                <h4>speed</h4>
+                <span class="catalog-tagline">Live download speed, upload speed, and ping.</span>
+              </div>
+              <p class="catalog-desc">
+                Terminal bandwidth and latency meter that saturates links across Cloudflare, Hetzner Helsinki, and nearby <code>fast.com</code> streams, printing live Unicode sparklines for download, upload, loaded TCP ping (<code>1.1.1.1:443</code>), and settled unloaded latency.
+              </p>
+              <div class="catalog-chips">
+                <span>Live Sparklines</span>
+                <span>Loaded + Unloaded Ping</span>
+                <span>Cloudflare + fast.com</span>
+              </div>
+              <div class="catalog-footer">
+                <div class="clone-box clone-box-sm">
+                  <code>git clone https://github.com/perkelelabs/speed</code>
+                  <button class="copy-btn" type="button" data-copy="git clone https://github.com/perkelelabs/speed" aria-label="Copy speed clone command">Copy</button>
+                </div>
+                <a class="link-primary" href="https://github.com/perkelelabs/speed" target="_blank" rel="noopener noreferrer">Repo -&gt;</a>
+              </div>
+            </article>
+
+            <!-- 25: OPEN -->
             <article id="project-open" class="catalog-card" data-repo="open" data-category="cli">
               <div class="catalog-card-top">
-                <span class="tag tag-amber">23 // SHELL UTILITY</span>
+                <span class="tag tag-amber">25 // SHELL UTILITY</span>
                 <span class="tag tag-outline">Bash</span>
                 <span class="repo-meta-live" data-repo-meta="open"></span>
               </div>
@@ -1247,10 +1405,10 @@
               </div>
             </article>
 
-            <!-- 24: SUDO-FINGER -->
+            <!-- 26: SUDO-FINGER -->
             <article id="project-sudo-finger" class="catalog-card" data-repo="sudo-finger" data-category="cli">
               <div class="catalog-card-top">
-                <span class="tag tag-amber">24 // FEDORA PAM FIX</span>
+                <span class="tag tag-amber">26 // FEDORA PAM FIX</span>
                 <span class="tag tag-outline">Bash + PAM</span>
                 <span class="repo-meta-live" data-repo-meta="sudo-finger"></span>
               </div>
@@ -1275,10 +1433,10 @@
               </div>
             </article>
 
-            <!-- 25: PODMAN-DOCKERER -->
+            <!-- 27: PODMAN-DOCKERER -->
             <article id="project-podman-dockerer" class="catalog-card" data-repo="podman-dockerer" data-category="cli">
               <div class="catalog-card-top">
-                <span class="tag tag-cyan">25 // CONTAINER TOOLING</span>
+                <span class="tag tag-cyan">27 // CONTAINER TOOLING</span>
                 <span class="tag tag-outline">Bash + Podman</span>
                 <span class="repo-meta-live" data-repo-meta="podman-dockerer"></span>
               </div>
@@ -1303,10 +1461,10 @@
               </div>
             </article>
 
-            <!-- 26: KLAUDE-SUOMI -->
+            <!-- 28: KLAUDE-SUOMI -->
             <article id="project-klaude-suomi" class="catalog-card" data-repo="klaude-suomi" data-category="cli">
               <div class="catalog-card-top">
-                <span class="tag tag-emerald">26 // AGENT SPINNER</span>
+                <span class="tag tag-emerald">28 // AGENT SPINNER</span>
                 <span class="tag tag-outline">Shell</span>
                 <span class="repo-meta-live" data-repo-meta="klaude-suomi"></span>
               </div>
@@ -1331,10 +1489,10 @@
               </div>
             </article>
 
-            <!-- 27: SMARTERDNS -->
+            <!-- 29: SMARTERDNS -->
             <article id="project-smarterdns" class="catalog-card" data-repo="smarterdns" data-category="network">
               <div class="catalog-card-top">
-                <span class="tag tag-amber">27 // DNS MULTIPLEXER // PLAN</span>
+                <span class="tag tag-amber">29 // DNS MULTIPLEXER // PLAN</span>
                 <span class="tag tag-outline">Rust · RFC</span>
                 <span class="repo-meta-live" data-repo-meta="smarterdns"></span>
               </div>
@@ -1363,7 +1521,7 @@
             <article class="catalog-card catalog-card-cta">
               <div class="catalog-card-top">
                 <span class="tag tag-emerald">GITHUB.COM/PERKELELABS</span>
-                <span class="tag tag-outline">MIT Open Source</span>
+                <span class="tag tag-outline">MIT &amp; GPLv2</span>
               </div>
               <div class="catalog-title-row">
                 <h4>All Repositories</h4>
@@ -1457,7 +1615,7 @@
             <article class="paper-card paper-card-dark">
               <div class="paper-card-top">
                 <span class="card-num">04</span>
-                <span class="tag tag-emerald-dark">MIT OPEN SOURCE</span>
+                <span class="tag tag-emerald-dark">MIT &amp; GPLV2</span>
               </div>
               <h3>Zero Telemetry. Forever.</h3>
               <p>Every tool is local-first, offline-safe, and openly audited at <strong>github.com/perkelelabs</strong>. No accounts, no tracking, no background phone-home.</p>
@@ -1489,6 +1647,8 @@
               <span class="tech-chip">Linux / Fedora</span>
               <span class="tech-chip">GNOME / Wayland</span>
               <span class="tech-chip">GTK4 + libadwaita</span>
+              <span class="tech-chip">AppKit / Win32</span>
+              <span class="tech-chip">libghostty-vt</span>
               <span class="tech-chip">Flatpak Portals</span>
               <span class="tech-chip">KVM / QEMU / PipeWire</span>
               <span class="tech-chip">NetworkManager &amp; D-Bus</span>
@@ -1529,19 +1689,20 @@
         <span>perkelelabs.com</span>
       </div>
       <div class="footer-links">
+        <a href="https://github.com/perkelelabs/pytty" target="_blank" rel="noopener noreferrer">pytty</a>
         <a href="https://github.com/perkelelabs/lapmode" target="_blank" rel="noopener noreferrer">lapmode</a>
         <a href="https://github.com/perkelelabs/fling" target="_blank" rel="noopener noreferrer">fling</a>
         <a href="https://github.com/perkelelabs/agent-status" target="_blank" rel="noopener noreferrer">agent-status</a>
         <a href="https://github.com/perkelelabs/ledge" target="_blank" rel="noopener noreferrer">ledge</a>
         <a href="https://github.com/perkelelabs/urlsesam" target="_blank" rel="noopener noreferrer">urlsesam</a>
         <a href="https://github.com/perkelelabs/senselscope" target="_blank" rel="noopener noreferrer">senselscope</a>
-        <a href="#catalog">Catalog (21)</a>
+        <a href="#catalog">Catalog (22)</a>
         <a href="https://github.com/perkelelabs" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
-      <div class="footer-copy">MIT License // Made in Finland</div>
+      <div class="footer-copy">MIT &amp; GPLv2 // Made in Finland</div>
     </div>
   </footer>
 
-  <script src="js/main.js?v=4" defer></script>
+  <script src="js/main.js?v=5" defer></script>
 </body>
 </html>
