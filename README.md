@@ -2,7 +2,7 @@
 
 Official website for **Perkele Labs** (`github.com/perkelelabs`).
 
-Zero-framework, static HTML/CSS/JS site showcasing all 29 public Perkele Labs open-source projects (`pytty`, `lapmode`, `fling`, `agent-status`, `ledge`, `urlsesam`, `senselscope`, `agentleman`, `strudel`, `linktuner`, `podium`, `petlauncher`, `harava`, `bestlinkd`, `gnome-freeze-watch`, `firefox-watchdoge`, `blinkpad`, `rektangel`, `leike`, `win-app-switcher`, `tiivis`, `gnome-focus-please`, `pingo`, `speed`, `open`, `sudo-finger`, `podman-dockerer`, `klaude-suomi`, and `smarterdns`) with progressive GitHub API sync for future public repositories.
+Zero-framework, static HTML/CSS/JS site showcasing all 29 public Perkele Labs open-source projects (`pytty`, `lapmode`, `fling`, `agent-status`, `ledge`, `urlsesam`, `senselscope`, `agentleman`, `dosirak`, `linktuner`, `podium`, `petlauncher`, `harava`, `bestlinkd`, `gnome-freeze-watch`, `firefox-watchdoge`, `blinkpad`, `rektangel`, `leike`, `win-app-switcher`, `tiivis`, `gnome-focus-please`, `pingo`, `speed`, `open`, `sudo-finger`, `podman-dockerer`, `klaude-suomi`, and `smarterdns`) with progressive GitHub API sync for future public repositories.
 
 ## Local Preview
 

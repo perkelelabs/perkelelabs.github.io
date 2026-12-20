@@ -567,7 +567,7 @@
   /* ------------------------------------------------------------------------
      7. Progressive GitHub Org Metadata Sync (graceful, cached, public-only)
      ------------------------------------------------------------------------ */
-  const CACHE_KEY = "prklbs_gh_repos_v5";
+  const CACHE_KEY = "prklbs_gh_repos_v6";
   const CACHE_TTL_MS = 10 * 60 * 1000;
   const FEATURED = new Set([
     "pytty",
@@ -578,7 +578,7 @@
     "urlsesam",
     "senselscope",
     "agentleman",
-    "strudel",
+    "dosirak",
     "linktuner",
     "podium",
     "petlauncher",
